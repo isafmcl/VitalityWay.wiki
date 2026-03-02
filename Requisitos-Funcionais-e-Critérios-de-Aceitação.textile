@@ -1,4 +1,4 @@
-🔴RF01 – Cadastro de Idoso
+RF01 – Cadastro de Idoso
 	•	Descrição: O sistema deve permitir o cadastro de idosos com dados pessoais.
 	•	Identificador: RF01
 	•	Classificação: Funcional
@@ -16,7 +16,7 @@ E exibir mensagem de sucesso
 
 ⸻
 
-🔴 RF02 – Agendamento de Consulta
+RF02 – Agendamento de Consulta
 	•	Descrição: O sistema deve permitir o registro de consultas vinculadas a um idoso e médico.
 	•	Identificador: RF02
 	•	Classificação: Funcional
@@ -33,7 +33,7 @@ Então o sistema deve salvar a consulta
 
 ⸻
 
-🟠 RF03 – Envio de Lembrete
+RF03 – Envio de Lembrete
 	•	Descrição: O sistema deve enviar lembrete automático 24h antes da consulta.
 	•	Identificador: RF03
 	•	Classificação: Funcional
@@ -49,7 +49,7 @@ Então o sistema deve enviar uma notificação ao idoso ou cuidador
 
 ⸻
 
-🟠 RF04 – Visualização de Consultas Futuras
+RF04 – Visualização de Consultas Futuras
 	•	Descrição: O sistema deve permitir listar consultas futuras.
 	•	Identificador: RF04
 	•	Classificação: Funcional
@@ -65,7 +65,7 @@ Então o sistema deve exibir apenas consultas com data futura
 
 ⸻
 
-🟡 RF05 – Histórico de Consultas
+RF05 – Histórico de Consultas
 	•	Descrição: O sistema deve permitir visualizar consultas passadas.
 	•	Identificador: RF05
 	•	Classificação: Funcional
@@ -81,14 +81,14 @@ Então o sistema deve listar todas as consultas já realizadas
 
 ⸻
 
-🟢 RNF01 – Usabilidade
+RNF01 – Usabilidade
 	•	Identificador: RNF01
 	•	Classificação: Não Funcional
 
 Descrição:
 O sistema deve possuir interface simples, com letras grandes, contraste adequado e botões intuitivos, facilitando o uso por idosos.
 
-Critério de Aceitação (Gherkin)
+Critério de Aceitação 
 
 Cenário: Acessibilidade visual
 Dado que o idoso acessa o sistema
