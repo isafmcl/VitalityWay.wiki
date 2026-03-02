@@ -1,0 +1,1 @@
+O VitalityWay tem como propósito central otimizar a gestão do cuidado com idosos através de uma plataforma digital intuitiva. O software visa reduzir erros na administração de medicamentos, monitorar sinais vitais de forma preventiva e centralizar a comunicação entre a rede de apoio (familiares, médicos e cuidadores), garantindo maior qualidade de vida e segurança ao idoso.
