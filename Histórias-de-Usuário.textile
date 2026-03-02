@@ -1,0 +1,29 @@
+HU01
+
+Como idoso,
+quero visualizar minhas próximas consultas
+para não esquecer compromissos médicos.
+
+HU02
+
+Como cuidador,
+quero cadastrar uma nova consulta
+para organizar os atendimentos médicos do idoso.
+
+HU03
+
+Como idoso,
+quero receber lembrete antes da consulta
+para me preparar com antecedência.
+
+HU04
+
+Como cuidador,
+quero visualizar o histórico de consultas
+para acompanhar o tratamento de saúde.
+
+HU05
+
+Como administrador,
+quero cadastrar médicos e especialidades
+para manter o sistema organizado.
