@@ -1,0 +1,28 @@
+As regras abaixo enfatizam a atividade que o software auxilia: organização e acompanhamento de consultas médicas para idosos.
+
+RN01 – Cadastro obrigatório
+
+O idoso deve estar previamente cadastrado para que consultas possam ser registradas.
+
+RN02 – Data válida
+
+O sistema não permitirá o agendamento de consultas com data anterior à data atual.
+
+RN03 – Lembrete automático
+
+O sistema enviará lembrete com pelo menos 24 horas de antecedência da consulta.
+
+RN04 – Associação obrigatória
+
+Toda consulta deve estar vinculada:
+	•	A um idoso
+	•	A um médico
+	•	A uma especialidade
+
+RN05 – Permissão de acesso
+
+Cuidadores cadastrados poderão visualizar e gerenciar as consultas do idoso vinculado.
+
+RN06 – Histórico preservado
+
+Consultas realizadas não poderão ser excluídas permanentemente, apenas marcadas como concluídas ou canceladas.
