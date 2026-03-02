@@ -1,0 +1,96 @@
+🔴RF01 – Cadastro de Idoso
+	•	Descrição: O sistema deve permitir o cadastro de idosos com dados pessoais.
+	•	Identificador: RF01
+	•	Classificação: Funcional
+	•	Referência: RN01, HU02
+
+Critério de Aceitação
+
+Cenário: Cadastro de idoso com sucesso
+Dado que o usuário está na tela de cadastro
+Quando preencher todos os campos obrigatórios corretamente
+E clicar em "Salvar"
+Então o sistema deve registrar o idoso
+E exibir mensagem de sucesso
+
+
+⸻
+
+🔴 RF02 – Agendamento de Consulta
+	•	Descrição: O sistema deve permitir o registro de consultas vinculadas a um idoso e médico.
+	•	Identificador: RF02
+	•	Classificação: Funcional
+	•	Referência: RN02, RN04, HU02
+
+Critério de Aceitação 
+
+Cenário: Agendamento com data válida
+Dado que o idoso está cadastrado
+Quando o usuário informar uma data futura
+E preencher médico e especialidade
+Então o sistema deve salvar a consulta
+
+
+⸻
+
+🟠 RF03 – Envio de Lembrete
+	•	Descrição: O sistema deve enviar lembrete automático 24h antes da consulta.
+	•	Identificador: RF03
+	•	Classificação: Funcional
+	•	Referência: RN03, HU03
+
+Critério de Aceitação 
+
+Cenário: Envio de lembrete automático
+Dado que existe uma consulta agendada
+Quando faltar 24 horas para a consulta
+Então o sistema deve enviar uma notificação ao idoso ou cuidador
+
+
+⸻
+
+🟠 RF04 – Visualização de Consultas Futuras
+	•	Descrição: O sistema deve permitir listar consultas futuras.
+	•	Identificador: RF04
+	•	Classificação: Funcional
+	•	Referência: HU01
+
+Critério de Aceitação 
+
+Cenário: Listagem de consultas futuras
+Dado que existem consultas cadastradas
+Quando o usuário acessar a tela "Próximas Consultas"
+Então o sistema deve exibir apenas consultas com data futura
+
+
+⸻
+
+🟡 RF05 – Histórico de Consultas
+	•	Descrição: O sistema deve permitir visualizar consultas passadas.
+	•	Identificador: RF05
+	•	Classificação: Funcional
+	•	Referência: RN06, HU04
+
+Critério de Aceitação 
+
+Cenário: Visualização do histórico
+Dado que existem consultas concluídas
+Quando o usuário acessar "Histórico"
+Então o sistema deve listar todas as consultas já realizadas
+
+
+⸻
+
+🟢 RNF01 – Usabilidade
+	•	Identificador: RNF01
+	•	Classificação: Não Funcional
+
+Descrição:
+O sistema deve possuir interface simples, com letras grandes, contraste adequado e botões intuitivos, facilitando o uso por idosos.
+
+Critério de Aceitação (Gherkin)
+
+Cenário: Acessibilidade visual
+Dado que o idoso acessa o sistema
+Então os textos devem possuir tamanho mínimo de 16px
+E os botões devem ser claramente identificáveis
