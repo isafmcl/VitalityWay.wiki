@@ -1,6 +1,6 @@
 # Bem-vindo à Wiki do VitalityWay!👴
 
-O **VitalityWay** é uma solução tecnológica projetada para transformar o cuidado de idosos, oferecendo suporte especializado para cuidadores e tranquilidade para familiares.
+O VitalityWay tem como objetivo facilitar o gerenciamento de consultas médicas de idosos, promovendo organização, autonomia e melhor acompanhamento da saúde.
 
 ## Sumário de Documentação
 1. [[Objetivo Geral]]
