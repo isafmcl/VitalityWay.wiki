@@ -1,0 +1,15 @@
+•Permitir o cadastro de idosos no sistema.
+	
+•Permitir o cadastro de cuidadores vinculados ao idoso.
+	
+•Permitir o cadastro de médicos e especialidades.
+	
+•Registrar consultas com data, horário e local.
+	
+•Enviar lembretes automáticos antes das consultas.
+	
+•Permitir o acompanhamento do histórico de consultas realizadas.
+	
+•Gerar relatórios simples de consultas futuras e passadas.
+	
+•Garantir interface simples e acessível para o público idoso.
