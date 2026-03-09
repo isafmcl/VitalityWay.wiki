@@ -96,6 +96,6 @@ Alguns exemplos são:
 - Testes automatizados, que verificam automaticamente se o sistema continua funcionando corretamente após alterações no código.
 - Uso de ferramentas de análise de qualidade de código, como SonarQube.
 - Testes de carga, que simulam vários usuários utilizando o sistema ao mesmo tempo.
-- **Auditorias de segurança**, realizadas por especialistas na área.
+- Auditorias de segurança, realizadas por especialistas na área.
 
 Essas práticas são comuns em empresas de desenvolvimento de software e ajudam a garantir maior qualidade e segurança nos sistemas!
