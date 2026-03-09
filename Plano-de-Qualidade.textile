@@ -1,4 +1,4 @@
-O plano de qualidade do sistema VitalityWay – (Sistema de Gerenciamento de Consultas para Idosos) foi elaborado com base no modelo de qualidade da ISO/IEC 25010, que apresenta critérios utilizados para avaliar a qualidade de softwares.
+O plano de qualidade do sistema VitalityWay - (Sistema de Gerenciamento de Consultas para Idosos) foi elaborado com base no modelo de qualidade da ISO/IEC 25010, que apresenta critérios utilizados para avaliar a qualidade de softwares.
 
 Para o desenvolvimento do VitalityWay, foram escolhidos alguns atributos de qualidade considerados mais importantes para o sistema, levando em conta principalmente o público que irá utilizar a aplicação, que são idosos e cuidadores.
 
