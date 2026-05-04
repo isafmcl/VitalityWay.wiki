@@ -49,7 +49,7 @@ As principais classes do sistema são:
 - `Medico` N — 1 `Especialidade`
 - `Consulta` 1 — N `Lembrete`
 
-> <img width="779" height="491" alt="Image" src="https://github.com/user-attachments/assets/9f2d9b01-342e-4fea-9b5b-ed99e3f7539e" />
+> <img width="721" height="415" alt="Image" src="https://github.com/user-attachments/assets/08eadc33-b1e5-423a-98da-49eb061cdc6b" />
 
 ---
 
