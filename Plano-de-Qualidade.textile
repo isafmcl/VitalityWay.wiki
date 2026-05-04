@@ -1,101 +1,69 @@
-O plano de qualidade do sistema VitalityWay - (Sistema de Gerenciamento de Consultas para Idosos) foi elaborado com base no modelo de qualidade da ISO/IEC 25010, que apresenta critérios utilizados para avaliar a qualidade de softwares.
+# Plano de Qualidade
 
-Para o desenvolvimento do VitalityWay, foram escolhidos alguns atributos de qualidade considerados mais importantes para o sistema, levando em conta principalmente o público que irá utilizar a aplicação, que são idosos e cuidadores.
-
----
-
-1. Índice pretendido para os atributos de qualidade relevantes
-
-1.1 Usabilidade
-
-Justificativa:
-
-Como o sistema será utilizado por idosos, é muito importante que a interface seja simples, fácil de entender e de utilizar. Dessa forma, o usuário consegue acessar as funcionalidades sem dificuldade.
-
-Metas quantitativas
-
-- O usuário deve conseguir agendar uma consulta em até 3 passos.
-- O tempo médio para aprender a utilizar o sistema deve ser menor que 5 minutos.
-- Os textos devem ser legíveis e com tamanho adequado.
+O plano de qualidade do VitalityWay foi elaborado com base no modelo ISO/IEC 25010.
+Para cada característica de qualidade relevante, foram definidas metas mensuráveis
+para os **atributos específicos** (sub-características).
 
 ---
 
-1.2 Confiabilidade
+## 1. Usabilidade
 
-Justificativa:
-
-O sistema precisa funcionar de forma estável, evitando erros que possam causar perda de informações ou falhas no agendamento das consultas.
-
-Metas quantitativas
-
-- O sistema deve ter disponibilidade mínima de 95%.
-- Devem ocorrer no máximo 3 falhas críticas por versão do sistema.
+| Atributo Específico | Meta |
+|---|---|
+| **Reconhecimento de adequação** | ≥ 80% dos usuários devem identificar a funcionalidade desejada na primeira tela sem ajuda |
+| **Capacidade de aprendizado** | Tempo médio para aprender a usar o sistema ≤ 5 minutos em teste com usuário real |
+| **Operabilidade** | Agendamento de consulta concluído em ≤ 3 passos/cliques |
+| **Acessibilidade** | Fonte mínima de 16px; contraste de cores ≥ 4.5:1 (padrão WCAG AA) |
 
 ---
 
-1.3 Eficiência de Desempenho
+## 2. Confiabilidade
 
-Justificativa:
-
-O sistema deve responder rapidamente às ações do usuário, para que a navegação seja simples e não gere dificuldade durante o uso.
-
-Metas quantitativas
-
-- O carregamento das páginas deve acontecer em até 2 segundos.
-- O registro de uma consulta deve levar menos de 3 segundos.
+| Atributo Específico | Meta |
+|---|---|
+| **Disponibilidade** | Sistema disponível ≥ 95% do tempo (uptime medido mensalmente) |
+| **Tolerância a falhas** | Nenhuma consulta agendada deve ser perdida em caso de queda de conexão durante o preenchimento |
+| **Maturidade** | ≤ 3 falhas críticas registradas por versão entregue |
 
 ---
 
-1.4 Segurança
+## 3. Eficiência de Desempenho
 
-Justificativa:
-
-Como o sistema pode armazenar dados pessoais e informações relacionadas à saúde, é importante garantir que apenas usuários autorizados tenham acesso às informações.
-
-Metas quantitativas
-
-- Todas as áreas do sistema devem exigir login para acesso.
-- As senhas devem ser armazenadas com criptografia.
+| Atributo Específico | Meta |
+|---|---|
+| **Comportamento em relação ao tempo** | Carregamento de qualquer tela ≤ 2 segundos em conexão 4G |
+| **Utilização de recursos** | Registro de consulta concluído em ≤ 3 segundos do lado do servidor |
 
 ---
 
-2. Metodologia para validação do índice obtido
+## 4. Segurança
 
-Para verificar se os atributos de qualidade definidos estão sendo atendidos, serão utilizadas algumas métricas e formas de avaliação durante o desenvolvimento do sistema.
-
----
-
-2.1 Métricas utilizadas
-
-| Métrica | Descrição |
-|------|------|
-| Tempo de resposta | Tempo médio de carregamento das páginas |
-| Taxa de erros | Quantidade de erros encontrados durante os testes |
-| Sucesso de tarefas | Percentual de usuários que conseguem realizar uma tarefa |
-| Número de falhas | Quantidade de falhas registradas durante o uso |
+| Atributo Específico | Meta |
+|---|---|
+| **Confidencialidade** | Todas as senhas armazenadas com hash bcrypt (custo mínimo 10) |
+| **Autenticidade** | 100% das rotas autenticadas devem rejeitar acessos sem token válido |
+| **Não-repúdio** | Todas as alterações de consulta devem registrar usuário responsável e timestamp |
 
 ---
 
-2.2 Ferramentas ou procedimentos de medição
+## 2. Metodologia para Validação
 
-Para avaliar esses indicadores de qualidade, serão utilizados alguns métodos simples durante o projeto:
+Para verificar se os atributos estão sendo atendidos, serão utilizadas:
 
-- Realização de testes manuais das funcionalidades do sistema.
-- Registro de erros utilizando GitHub Issues.
-- Testes simulando o uso do sistema por idosos ou cuidadores.
-- Observação do tempo de resposta durante o uso do sistema.
+- **Testes manuais** de funcionalidades com usuários simulando idosos e cuidadores
+- **Registro de erros** via GitHub Issues
+- **Observação de tempo de resposta** durante uso do sistema
+- **Revisão de código** para verificar criptografia e controle de acesso
 
 ---
 
-3. Métodos de medição e validação em contexto profissional
+## 3. Métodos em Contexto Profissional
 
-Em um ambiente profissional de desenvolvimento de software, existem outras técnicas que poderiam ser utilizadas para avaliar a qualidade do sistema. Porém, devido às limitações de tempo e recursos do projeto acadêmico, essas práticas não serão aplicadas neste trabalho.
+Em ambiente profissional, práticas complementares incluiriam:
 
-Alguns exemplos são:
+- Testes automatizados (ex: Jest, Cypress)
+- Análise estática de código (ex: SonarQube)
+- Testes de carga (ex: JMeter)
+- Auditorias de segurança (OWASP)
 
-- Testes automatizados, que verificam automaticamente se o sistema continua funcionando corretamente após alterações no código.
-- Uso de ferramentas de análise de qualidade de código, como SonarQube.
-- Testes de carga, que simulam vários usuários utilizando o sistema ao mesmo tempo.
-- Auditorias de segurança, realizadas por especialistas na área.
-
-Essas práticas são comuns em empresas de desenvolvimento de software e ajudam a garantir maior qualidade e segurança nos sistemas!
+Devido às limitações do projeto acadêmico, essas práticas não serão implementadas.
