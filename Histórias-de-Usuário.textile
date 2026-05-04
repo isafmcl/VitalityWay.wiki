@@ -1,29 +1,63 @@
+# Histórias de Usuário
+
+## Personas
+
+### Persona 1 — Idoso Usuário
+
+**Nome:** Seu Antônio  
+**Idade:** 72 anos  
+**Perfil:** Aposentado, mora sozinho, tem dificuldade com tecnologia e depende do celular para acessar informações de saúde. Tem consultas frequentes com cardiologista e endocrinologista.  
+**Objetivo principal:** Não perder consultas médicas e entender seus próximos compromissos de saúde com facilidade.  
+**Dificuldades:** Telas pequenas, termos técnicos, muitos passos para realizar uma ação.
+
+---
+
+### Persona 2 — Cuidador/Familiar
+
+**Nome:** Carla  
+**Idade:** 42 anos  
+**Perfil:** Filha de Seu Antônio, trabalha fora e agenda as consultas do pai remotamente. Tem familiaridade com tecnologia.  
+**Objetivo principal:** Organizar e acompanhar a agenda médica do idoso sem precisar estar presente fisicamente.  
+**Dificuldades:** Falta de visibilidade sobre o histórico e dificuldade de comunicação sobre mudanças de horário.
+
+---
+
+### Persona 3 — Administrador do Sistema
+
+**Nome:** Equipe VitalityWay  
+**Perfil:** Responsável pela manutenção do sistema, cadastro de médicos, especialidades e configurações gerais.  
+**Objetivo principal:** Manter o sistema organizado e funcionando corretamente para os demais usuários.
+
+---
+
+## Histórias de Usuário
+
 HU01
 
-Como idoso,
-quero visualizar minhas próximas consultas
+Como **Seu Antônio (idoso)**,  
+quero visualizar minhas próximas consultas  
 para não esquecer compromissos médicos.
 
 HU02
 
-Como cuidador,
-quero cadastrar uma nova consulta
+Como **Carla (cuidadora)**,  
+quero cadastrar uma nova consulta  
 para organizar os atendimentos médicos do idoso.
 
 HU03
 
-Como idoso,
-quero receber lembrete antes da consulta
+Como **Seu Antônio (idoso)**,  
+quero receber lembrete antes da consulta  
 para me preparar com antecedência.
 
 HU04
 
-Como cuidador,
-quero visualizar o histórico de consultas
+Como **Carla (cuidadora)**,  
+quero visualizar o histórico de consultas  
 para acompanhar o tratamento de saúde.
 
 HU05
 
-Como administrador,
-quero cadastrar médicos e especialidades
+Como **administrador**,  
+quero cadastrar médicos e especialidades  
 para manter o sistema organizado.
