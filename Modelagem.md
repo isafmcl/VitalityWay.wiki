@@ -49,7 +49,7 @@ As principais classes do sistema são:
 - `Medico` N — 1 `Especialidade`
 - `Consulta` 1 — N `Lembrete`
 
-> [diagrama_classes.drawio](https://github.com/user-attachments/files/27364791/diagrama_classes.drawio)
+> <img width="779" height="491" alt="Image" src="https://github.com/user-attachments/assets/9f2d9b01-342e-4fea-9b5b-ed99e3f7539e" />
 
 ---
 
