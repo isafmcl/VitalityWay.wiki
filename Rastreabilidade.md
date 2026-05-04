@@ -22,20 +22,10 @@ as Regras de Negócio (RNs) e os critérios de qualidade do Plano de Qualidade.
 
 | Requisito Funcional | Usabilidade | Confiabilidade | Desempenho | Segurança |
 |---|---|---|---|---|
-| RF01 — Listar consultas | ✅ (interface clara) | ✅ (dados consistentes) | ✅ (≤ 2s) | ✅ (acesso restrito) |
-| RF02 — Agendamento | ✅ (≤ 3 passos) | ✅ (sem perda de dados) | ✅ (≤ 3s) | ✅ (login obrigatório) |
-| RF03 — Notificações | — | ✅ (reenvio em falha) | — | — |
-| RF04 — Histórico | ✅ (fácil navegação) | ✅ (completo e correto) | ✅ (≤ 2s) | ✅ (acesso restrito) |
-| RF05 — Cadastro médico | ✅ (formulário simples) | ✅ (sem duplicatas) | — | ✅ (apenas admin) |
+| RF01 — Listar consultas |  (interface clara) | (dados consistentes) | (≤ 2s) | (acesso restrito) |
+| RF02 — Agendamento |  (≤ 3 passos) | (sem perda de dados) | (≤ 3s) | (login obrigatório) |
+| RF03 — Notificações | — |  (reenvio em falha) | — | — |
+| RF04 — Histórico | (fácil navegação) | (completo e correto) |  (≤ 2s) |  (acesso restrito) |
+| RF05 — Cadastro médico |  (formulário simples) | (sem duplicatas) | — | (apenas admin) |
 
 ---
-
-## Observações
-
-- Requisitos sem cobertura de qualidade devem ser revisados.
-- A rastreabilidade deve ser atualizada a cada nova HU ou RF adicionado.
-- Os itens desta matriz se baseiam nas páginas:
-  [Histórias de Usuário](./Histórias-de-Usuário) |
-  [Requisitos Funcionais](./Requisitos-Funcionais-e-Critérios-de-Aceitação) |
-  [Regras de Negócio](./Regras-de-Negócio) |
-  [Plano de Qualidade](./Plano-de-Qualidade)
