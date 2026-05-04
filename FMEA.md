@@ -13,7 +13,7 @@ VitalityWay, seus efeitos, causas e as ações de mitigação planejadas.
 
 | # | Função/Processo | Modo de Falha | Efeito da Falha | S | Causa Potencial | O | Controle Atual | D | RPN | Ação Recomendada |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Agendamento de consulta | Consulta não é salva | Idoso perde compromisso médico | 9 | Falha de conexão durante o envio | 5 | Nenhum | 7 | 315 | Implementar salvamento automático (draft) e confirmação visual |
+| 1 | Agendamento de consulta | Consulta não é salva | Idoso perde compromisso médico | 9 | Falha de conexão durante o envio | 5 | Nenhum | 7 | 315 | Implementar salvamento automático e confirmação visual |
 | 2 | Envio de lembrete | Lembrete não é enviado | Idoso esquece a consulta | 8 | Falha no serviço de notificação | 4 | Nenhum | 6 | 192 | Adicionar log de lembretes e reenvio automático em falha |
 | 3 | Login | Usuário não consegue autenticar | Bloqueio total de acesso | 8 | Senha incorreta ou sessão expirada | 5 | Mensagem de erro genérica | 4 | 160 | Implementar "esqueci minha senha" e mensagens de erro claras |
 | 4 | Visualização de consultas | Consultas de outro usuário são exibidas | Violação de privacidade | 10 | Falha no controle de acesso por sessão | 2 | Autenticação obrigatória | 3 | 60 | Testes de autorização e revisão de código nas rotas protegidas |
