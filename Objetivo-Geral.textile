@@ -1,10 +1,13 @@
 O VitalityWay tem como objetivo facilitar o gerenciamento de consultas médicas de idosos, promovendo organização, autonomia e melhor acompanhamento da saúde.
 
 O sistema auxilia idosos, familiares e cuidadores no controle de:
-Agendamento de consultas
-Lembretes automáticos
-Histórico médico
-Controle de especialidades médicas
-Organização de datas e horários
 
-O software busca reduzir faltas em consultas, esquecimentos e desorganização no acompanhamento da saúde, contribuindo para uma melhor qualidade de vida.
+- Agendamento de consultas médicas
+- Lembretes automáticos antes das consultas
+- Histórico de consultas realizadas
+- Cadastro e controle de especialidades médicas
+- Organização de datas, horários e locais de atendimento
+
+O VitalityWay busca reduzir faltas em consultas, esquecimentos e desorganização no acompanhamento da saúde, contribuindo diretamente para uma melhor qualidade de vida da população idosa.
+
+O sistema é voltado para três perfis de usuário: o **idoso** (beneficiário principal), o **cuidador** (responsável pelo gerenciamento das consultas) e o **administrador** (responsável pela manutenção dos dados do sistema, como médicos e especialidades).
