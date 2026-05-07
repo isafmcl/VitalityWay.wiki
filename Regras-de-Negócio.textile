@@ -1,28 +1,29 @@
+## Regras de Negócio
+
 As regras abaixo enfatizam a atividade que o software auxilia: organização e acompanhamento de consultas médicas para idosos.
 
-RN01 – Cadastro obrigatório
+---
 
+**RN01 – Consultas visíveis por usuário**
+O sistema deve exibir apenas as consultas futuras vinculadas ao usuário logado.
+
+**RN02 – Data válida**
+O sistema não permitirá o agendamento de consultas com data anterior à data atual. O médico associado deve estar previamente cadastrado.
+
+**RN03 – Lembrete automático**
+O sistema enviará lembretes automáticos com 24 horas e com 1 hora de antecedência da consulta.
+
+**RN04 – Acesso ao histórico**
+O histórico de consultas é visível apenas para o cuidador vinculado ao idoso.
+
+**RN05 – CRM único**
+O CRM do médico deve ser único no sistema. Não é permitido cadastrar dois médicos com o mesmo CRM.
+
+**RN06 – Cadastro obrigatório**
 O idoso deve estar previamente cadastrado para que consultas possam ser registradas.
 
-RN02 – Data válida
+**RN07 – Vínculo de cuidador**
+Cuidadores cadastrados poderão visualizar e gerenciar as consultas do idoso ao qual estão vinculados.
 
-O sistema não permitirá o agendamento de consultas com data anterior à data atual.
-
-RN03 – Lembrete automático
-
-O sistema enviará lembrete com pelo menos 24 horas de antecedência da consulta.
-
-RN04 – Associação obrigatória
-
-Toda consulta deve estar vinculada:
-	•	A um idoso
-	•	A um médico
-	•	A uma especialidade
-
-RN05 – Permissão de acesso
-
-Cuidadores cadastrados poderão visualizar e gerenciar as consultas do idoso vinculado.
-
-RN06 – Histórico preservado
-
-Consultas realizadas não poderão ser excluídas permanentemente, apenas marcadas como concluídas ou canceladas.
+**RN08 – Histórico preservado**
+Consultas realizadas não poderão ser excluídas permanentemente; apenas marcadas como concluídas ou canceladas.
