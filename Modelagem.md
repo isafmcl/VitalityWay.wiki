@@ -17,8 +17,6 @@ O diagrama abaixo representa os principais atores e suas interações com o sist
 
 Esta página centraliza os links para todos os casos de teste do VitalityWay, organizados por técnica de caixa preta.
 
-Template utilizado: [Modelo de Caso de Teste](Modelo-de-Caso-de-Teste)
-
 ---
 
 ## Partição de Equivalência
