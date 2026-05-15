@@ -13,6 +13,50 @@ O diagrama abaixo representa os principais atores e suas interações com o sist
 - **Idoso** — visualiza consultas e recebe lembretes
 - **Cuidador** — agenda, edita e visualiza o histórico de consultas
 - **Administrador** — gerencia médicos e especialidades
+# Modelagem
+
+Esta página centraliza os links para todos os casos de teste do VitalityWay, organizados por técnica de caixa preta.
+
+Template utilizado: [Modelo de Caso de Teste](Modelo-de-Caso-de-Teste)
+
+---
+
+## Partição de Equivalência
+
+| ID | Caso de Teste | Tipo |
+|---|---|---|
+| [CT-PE-01](CT-PE-01) | Cadastro de idoso — classes válidas e inválidas | Aceite (T1, T2) |
+| [CT-PE-02](CT-PE-02) | Agendamento de consulta — dados válidos e inválidos | Aceite (T3) |
+| [CT-PE-03](CT-PE-03) | Login — credenciais válidas e inválidas | Aceite (T9) |
+| [CT-PE-04](CT-PE-04) | Validação de CRM duplicado no cadastro de médico | Controle de Falha (TF5) |
+| [CT-PE-05](CT-PE-05) | Campos obrigatórios em branco no cadastro de idoso | Controle de Falha (TF7) |
+| [CT-PE-06](CT-PE-06) | Autenticação com token expirado | Controle de Falha (TF3) |
+
+---
+
+## Análise de Valor de Borda
+
+| ID | Caso de Teste | Tipo |
+|---|---|---|
+| [CT-VB-01](CT-VB-01) | Agendamento — limite de data (hoje, ontem, amanhã) | Aceite (T4) |
+| [CT-VB-02](CT-VB-02) | Lembrete — janela de 24h (exato, antes, depois) | Aceite (T5) |
+| [CT-VB-03](CT-VB-03) | Acessibilidade — tamanho mínimo de fonte (15px, 16px, 17px) | Aceite (T10) |
+| [CT-VB-04](CT-VB-04) | Bloqueio de data passada — valores de borda via interface e API | Controle de Falha (TF8) |
+| [CT-VB-05](CT-VB-05) | Disparo de lembrete — limites de antecedência | Controle de Falha (TF2) |
+| [CT-VB-06](CT-VB-06) | Fonte mínima em diferentes viewports | Controle de Falha (TF10) |
+
+---
+
+## Tabela de Decisão
+
+| ID | Caso de Teste | Tipo |
+|---|---|---|
+| [CT-TD-01](CT-TD-01) | Agendamento — combinações de campos obrigatórios | Aceite (T3) |
+| [CT-TD-02](CT-TD-02) | Listagem de consultas futuras — combinações de status e data | Aceite (T6, T8) |
+| [CT-TD-03](CT-TD-03) | Histórico — combinações de datas e status | Aceite (T7) |
+| [CT-TD-04](CT-TD-04) | Salvamento de consulta — combinações de resposta do servidor | Controle de Falha (TF1) |
+| [CT-TD-05](CT-TD-05) | Filtragem de consultas canceladas — combinações de status | Controle de Falha (TF9) |
+| [CT-TD-06](CT-TD-06) | Isolamento de sessão — combinações de usuário e consulta | Controle de Falha (TF4) |
 
 **Casos de Uso principais:**
 - UC01: Visualizar consultas agendadas
