@@ -27,14 +27,11 @@ O diagrama representa os principais atores e suas interações com o sistema.
 - UC08: Cadastrar especialidade
 - UC09: Fazer login
 - UC10: Recuperar senha
-
-> ⚠️ Para exibir a imagem na wiki: abra o `.drawio` no app.diagrams.net → File → Export as → PNG → faça upload da imagem aqui usando o editor da wiki (botão de imagem).
-
 ---
 
 ## 2. Diagrama de Classes
 
-📎 **Arquivo editável:** `diagrama_classes.drawio`
+📎 <img width="961" height="501" alt="Image" src="https://github.com/user-attachments/assets/23d884b1-f0b0-44ad-bd98-1b11717169bb" />
 
 As principais classes do sistema são:
 
@@ -58,8 +55,7 @@ As principais classes do sistema são:
 
 ## 3. Diagrama de Sequência — Agendamento de Consulta
 
-📎 **Arquivo editável:** `diagrama_sequencia_agendamento.drawio`
-
+📎 <img width="371" height="766" alt="Image" src="https://github.com/user-attachments/assets/999f016f-33b7-4424-8c6b-176657aafc75" />
 **Fluxo principal:**
 
 1. Cuidador acessa a tela de agendamento
@@ -74,8 +70,9 @@ As principais classes do sistema são:
 
 ## 4. Diagrama de Atividades — Recebimento de Lembrete
 
-📎 **Arquivo editável:** `diagrama_atividades_lembrete.drawio`
+📎 
 
+<img width="931" height="581" alt="Image" src="https://github.com/user-attachments/assets/09bfd0a6-1b11-4562-a2a3-2b8b623c2e3d" />
 **Fluxo:**
 
 1. Sistema verifica consultas agendadas para as próximas 24h
