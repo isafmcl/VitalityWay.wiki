@@ -1,0 +1,130 @@
+# Rastreabilidade de Requisitos
+
+Esta página apresenta a matriz de rastreabilidade do VitalityWay, relacionando
+as Histórias de Usuário (HUs) com os Requisitos Funcionais (RFs),
+as Regras de Negócio (RNs) e os critérios de qualidade do Plano de Qualidade.
+
+---
+
+## Matriz de Rastreabilidade: HU × RF × RN# Monitoramento: Rastreabilidade
+
+Esta página apresenta a matriz de rastreabilidade do VitalityWay, relacionando os **testes de aceite** (T#) e os **testes de controle de falha** (TF#) com os **requisitos** (R#) e os **modos de falha** (F#) identificados na análise FMEA.
+
+---
+
+## Índices
+
+### Requisitos (R#)
+| # | Requisito |
+|---|---|
+| R1 | RF01 — Cadastro de idoso com dados pessoais |
+| R2 | RF02 — Agendamento de consulta vinculada a idoso e médico |
+| R3 | RF03 — Envio de lembrete automático 24h antes da consulta |
+| R4 | RF04 — Visualização de consultas futuras |
+| R5 | RF05 — Visualização do histórico de consultas passadas |
+| R6 | RNF01 — Interface acessível (fonte ≥ 16px, contraste adequado) |
+
+### Modos de Falha (F#)
+| # | Modo de Falha |
+|---|---|
+| F1 | Consulta não é salva após preenchimento do formulário |
+| F2 | Lembrete não é disparado 24h antes da consulta |
+| F3 | Usuário não consegue autenticar mesmo com credenciais corretas |
+| F4 | Consultas de outro usuário são exibidas na tela |
+| F5 | Médico cadastrado com CRM duplicado |
+| F6 | Histórico de consultas exibido de forma incompleta |
+| F7 | Campos obrigatórios do cadastro de idoso aceitos em branco |
+| F8 | Sistema permite agendar consulta com data no passado |
+| F9 | Consultas canceladas aparecem na lista de consultas futuras |
+| F10 | Textos exibidos abaixo do tamanho mínimo de 16px |
+
+### Testes de Aceite (T#)
+| # | Descrição |
+|---|---|
+| T1 | Cadastro de idoso com todos os campos obrigatórios preenchidos corretamente |
+| T2 | Tentativa de cadastro de idoso com campos obrigatórios em branco |
+| T3 | Agendamento de consulta com data futura, médico e especialidade válidos |
+| T4 | Tentativa de agendamento com data no passado |
+| T5 | Envio de lembrete 24h antes da consulta agendada |
+| T6 | Verificação de que consultas futuras são exibidas corretamente na listagem |
+| T7 | Verificação de que consultas passadas aparecem no histórico |
+| T8 | Verificação de que consultas canceladas não aparecem entre as futuras |
+| T9 | Login com credenciais válidas e inválidas |
+| T10 | Verificação de acessibilidade: tamanho de fonte mínimo de 16px |
+
+### Testes de Controle de Falha (TF#)
+| # | Descrição |
+|---|---|
+| TF1 | Teste de confirmação de salvamento de consulta (sucesso e falha simulada) |
+| TF2 | Teste de disparo e log de lembrete 24h antes da consulta |
+| TF3 | Teste de autenticação com token expirado e recuperação de senha |
+| TF4 | Teste de isolamento de dados por sessão entre usuários distintos |
+| TF5 | Teste de validação de CRM duplicado no cadastro de médico |
+| TF6 | Teste de completude do histórico com volume controlado de registros |
+| TF7 | Teste de validação de campos obrigatórios no cadastro de idoso (front e API) |
+| TF8 | Teste de bloqueio de data passada no agendamento (interface e API) |
+| TF9 | Teste de exibição apenas de consultas ativas na lista de futuras |
+| TF10 | Teste de tamanho mínimo de fonte em diferentes telas e viewports |
+
+---
+
+## Legenda de Estados
+
+| Estado | Significado |
+|---|---|
+| P | Pendente |
+| C | Em construção |
+| I | Implementado |
+| A | Aprovado |
+| R | Reprovado |
+| - | Não se aplica |
+
+---
+
+## Matriz de Rastreabilidade
+
+| Teste | R1 | R2 | R3 | R4 | R5 | R6 | F1 | F2 | F3 | F4 | F5 | F6 | F7 | F8 | F9 | F10 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| T1  | P  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | P  | -  | -  | -   |
+| T2  | P  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | P  | -  | -  | -   |
+| T3  | -  | P  | -  | -  | -  | -  | P  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
+| T4  | -  | P  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | P  | -  | -   |
+| T5  | -  | -  | P  | -  | -  | -  | -  | P  | -  | -  | -  | -  | -  | -  | -  | -   |
+| T6  | -  | -  | -  | P  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | P  | -   |
+| T7  | -  | -  | -  | -  | P  | -  | -  | -  | -  | -  | -  | P  | -  | -  | -  | -   |
+| T8  | -  | -  | -  | P  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | P  | -   |
+| T9  | -  | -  | -  | -  | -  | -  | -  | -  | P  | P  | -  | -  | -  | -  | -  | -   |
+| T10 | -  | -  | -  | -  | -  | P  | -  | -  | -  | -  | -  | -  | -  | -  | -  | P   |
+| TF1 | -  | -  | -  | -  | -  | -  | P  | -  | -  | -  | -  | -  | -  | -  | -  | -   |
+| TF2 | -  | -  | -  | -  | -  | -  | -  | P  | -  | -  | -  | -  | -  | -  | -  | -   |
+| TF3 | -  | -  | -  | -  | -  | -  | -  | -  | P  | -  | -  | -  | -  | -  | -  | -   |
+| TF4 | -  | -  | -  | -  | -  | -  | -  | -  | -  | P  | -  | -  | -  | -  | -  | -   |
+| TF5 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | P  | -  | -  | -  | -  | -   |
+| TF6 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | P  | -  | -  | -  | -   |
+| TF7 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | P  | -  | -  | -   |
+| TF8 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | P  | -  | -   |
+| TF9 | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | P  | -   |
+| TF10| -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | P   |
+
+
+| História de Usuário | Requisito Funcional | Regra de Negócio |
+|---|---|---|
+| HU01 — Visualizar próximas consultas | RF01 — Listar consultas agendadas | RN01 — Exibir apenas consultas futuras do usuário logado |
+| HU02 — Cadastrar nova consulta | RF02 — Formulário de agendamento | RN02 — Data não pode ser no passado; médico deve estar cadastrado |
+| HU03 — Receber lembrete | RF03 — Envio de notificação | RN03 — Lembrete enviado 24h e 1h antes da consulta |
+| HU04 — Visualizar histórico | RF04 — Listar consultas passadas | RN04 — Histórico visível apenas para o cuidador vinculado ao idoso |
+| HU05 — Cadastrar médicos | RF05 — CRUD de médicos e especialidades | RN05 — CRM deve ser único no sistema |
+
+---
+
+## Matriz de Rastreabilidade: RF × Atributo de Qualidade
+
+| Requisito Funcional | Usabilidade | Confiabilidade | Desempenho | Segurança |
+|---|---|---|---|---|
+| RF01 — Listar consultas |  (interface clara) | (dados consistentes) | (≤ 2s) | (acesso restrito) |
+| RF02 — Agendamento |  (≤ 3 passos) | (sem perda de dados) | (≤ 3s) | (login obrigatório) |
+| RF03 — Notificações | — |  (reenvio em falha) | — | — |
+| RF04 — Histórico | (fácil navegação) | (completo e correto) |  (≤ 2s) |  (acesso restrito) |
+| RF05 — Cadastro médico |  (formulário simples) | (sem duplicatas) | — | (apenas admin) |
+
+---
