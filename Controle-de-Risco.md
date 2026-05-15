@@ -1,6 +1,6 @@
 # Controle de Risco
 
-Esta página descreve as ações de controle baseadas em **testes** para cada modo de falha identificado na [FMEA]
+Esta página descreve as ações de controle baseadas em **testes** para cada modo de falha identificado na FMEA
 (Análise-e-Controle-de-Risco-de-Produto). Cada ação inclui uma descrição sucinta do teste e a referência ao modo de falha controlado.
 
 ---
