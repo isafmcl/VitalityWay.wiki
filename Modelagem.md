@@ -29,7 +29,7 @@ Esta página centraliza os links para todos os casos de teste do VitalityWay, or
 ## Análise de Valor de Borda
 - https://github.com/isafmcl/VitalityWay/wiki/CT07-%E2%80%94%E2%80%90-Agendamento-data-exatamente-hoje
 - https://github.com/isafmcl/VitalityWay/wiki/CT08-%E2%80%90-Agendamento-data-exatamente-amanha
-- [[CT09 - Lembrete janela 24h exata]]
+- https://github.com/isafmcl/VitalityWay/wiki/CT09-%E2%80%90-Tamanho-de-fonte-16px
 - [[CT10 - Cadastro idoso campos no limite de caracteres]]
 - [[CT11 - Carregamento página limite 2 segundos]]
 - [[CT12 - Registro consulta limite 3 segundos]]
