@@ -35,7 +35,7 @@ Esta página centraliza os links para todos os casos de teste do VitalityWay, or
 - https://github.com/isafmcl/VitalityWay/wiki/CT12-%E2%80%90-Lembrete-23h-antes)
 
 ## Tabela de Decisão
-- [[CT13 - Login combinações email e senha]]
+- https://github.com/isafmcl/VitalityWay/wiki/CT13-%E2%80%90-Login-combinacoes-email-e-senha
 - [[CT14 - Agendamento combinações campos obrigatórios]]
 - [[CT15 - Cadastro idoso combinações campos obrigatórios]]
 - [[CT16 - CRM duplicado com e sem registro existente]]
