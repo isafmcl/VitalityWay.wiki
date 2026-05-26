@@ -17,7 +17,7 @@ A FMEA (Failure Mode and Effects Analysis) identifica possíveis modos de falha 
 
 ## Tabela FMEA
 
-| # | Função do Produto | Modo de Falha | Efeito da Falha | S | Causa Potencial | O | Controle Atual | D | RPN | Ação Recomendada |
+| # | Função do Produto | Modo de Falha | Efeito da Falha | S | Causa Potencial | O | Controle Atual | D | RPN | Ação de Controle|
 |---|---|---|---|---|---|---|---|---|---|---|
 | F1 | Agendamento de consulta | Consulta não é salva após preenchimento do formulário | Idoso perde compromisso médico sem receber aviso | 9 | Falta de validação de resposta do servidor antes de confirmar ao usuário | 5 | Nenhum | 7 | 315 | Implementar confirmação visual pós-salvamento e mensagem de erro explícita em caso de falha |
 | F2 | Envio de lembrete | Lembrete não é disparado 24h antes da consulta | Idoso esquece a consulta e falta ao atendimento | 8 | Falha silenciosa no serviço de notificação sem registro de erro | 4 | Nenhum | 7 | 224 | Implementar log de envio e mecanismo de reenvio automático em caso de falha |
