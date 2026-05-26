@@ -30,7 +30,7 @@ Esta página centraliza os links para todos os casos de teste do VitalityWay, or
 - https://github.com/isafmcl/VitalityWay/wiki/CT07-%E2%80%94%E2%80%90-Agendamento-data-exatamente-hoje
 - https://github.com/isafmcl/VitalityWay/wiki/CT08-%E2%80%90-Agendamento-data-exatamente-amanha
 - https://github.com/isafmcl/VitalityWay/wiki/CT09-%E2%80%90-Tamanho-de-fonte-16px
-- [[CT10 - Cadastro idoso campos no limite de caracteres]]
+- https://github.com/isafmcl/VitalityWay/wiki/CT10-%E2%80%90-Tamanho-de-fonte-15px
 - [[CT11 - Carregamento página limite 2 segundos]]
 - [[CT12 - Registro consulta limite 3 segundos]]
 
