@@ -25,8 +25,7 @@ Esta página centraliza os links para todos os casos de teste do VitalityWay, or
 - https://github.com/isafmcl/VitalityWay/wiki/CT03-%E2%80%94-Login-credenciais-validas
 - https://github.com/isafmcl/VitalityWay/wiki/CT04-%E2%80%94%E2%80%90-Login-senha-incorreta
 - https://github.com/isafmcl/VitalityWay/wiki/CT05-%E2%80%94-Agendamento-data-futura-valida
-- [[CT06 - Cadastro médico CRM válido e inválido]]
-
+- https://github.com/isafmcl/VitalityWay/wiki/CT06-%E2%80%94--Agendamento-data-no-passado
 ## Análise de Valor de Borda
 - [[CT07 - Agendamento data limite hoje e amanhã]]
 - [[CT08 - Tamanho fonte 15px e 16px]]
