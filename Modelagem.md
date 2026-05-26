@@ -31,7 +31,7 @@ Esta página centraliza os links para todos os casos de teste do VitalityWay, or
 - https://github.com/isafmcl/VitalityWay/wiki/CT08-%E2%80%90-Agendamento-data-exatamente-amanha
 - https://github.com/isafmcl/VitalityWay/wiki/CT09-%E2%80%90-Tamanho-de-fonte-16px
 - https://github.com/isafmcl/VitalityWay/wiki/CT10-%E2%80%90-Tamanho-de-fonte-15px
-- [[CT11 - Carregamento página limite 2 segundos]]
+- https://github.com/isafmcl/VitalityWay/wiki/CT11-%E2%80%90-Lembrete-24h-antes
 - [[CT12 - Registro consulta limite 3 segundos]]
 
 ## Tabela de Decisão
