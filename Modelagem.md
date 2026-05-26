@@ -39,7 +39,7 @@ Esta página centraliza os links para todos os casos de teste do VitalityWay, or
 - https://github.com/isafmcl/VitalityWay/wiki/CT14-%E2%80%90-Agendamento-combinacoes-campos-obrigatorios
 - https://github.com/isafmcl/VitalityWay/wiki/CT15-%E2%80%90-Cadastro-medico-combinacoes-CRM-e-nome
 - https://github.com/isafmcl/VitalityWay/wiki/CT16-%E2%80%90-Visualizacao-usuario-autenticado-vs-nao-autenticado
-- [[CT17 - Cancelamento consulta e exibição na lista]]
+- https://github.com/isafmcl/VitalityWay/wiki/CT17-%E2%80%90-Lembrete-consulta-ativa-vs-cancelada
 - [[CT18 - Recuperação senha email válido e inválido]]
 
 **Casos de Uso principais:**
