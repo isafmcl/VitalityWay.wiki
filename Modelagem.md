@@ -32,7 +32,7 @@ Esta página centraliza os links para todos os casos de teste do VitalityWay, or
 - https://github.com/isafmcl/VitalityWay/wiki/CT09-%E2%80%90-Tamanho-de-fonte-16px
 - https://github.com/isafmcl/VitalityWay/wiki/CT10-%E2%80%90-Tamanho-de-fonte-15px
 - https://github.com/isafmcl/VitalityWay/wiki/CT11-%E2%80%90-Lembrete-24h-antes
-- [[CT12 - Registro consulta limite 3 segundos]]
+- https://github.com/isafmcl/VitalityWay/wiki/CT12-%E2%80%90-Lembrete-23h-antes)
 
 ## Tabela de Decisão
 - [[CT13 - Login combinações email e senha]]
