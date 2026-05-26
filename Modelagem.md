@@ -24,7 +24,7 @@ Esta página centraliza os links para todos os casos de teste do VitalityWay, or
 - https://github.com/isafmcl/VitalityWay/wiki/CT02-%E2%80%90-Cadastro-de-idoso-campos-em-branco
 - https://github.com/isafmcl/VitalityWay/wiki/CT03-%E2%80%94-Login-credenciais-validas
 - https://github.com/isafmcl/VitalityWay/wiki/CT04-%E2%80%94%E2%80%90-Login-senha-incorreta
-- [[CT05 - Visualização consultas futuras]]
+- https://github.com/isafmcl/VitalityWay/wiki/CT05-%E2%80%94-Agendamento-data-futura-valida
 - [[CT06 - Cadastro médico CRM válido e inválido]]
 
 ## Análise de Valor de Borda
