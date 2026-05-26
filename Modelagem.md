@@ -40,7 +40,7 @@ Esta página centraliza os links para todos os casos de teste do VitalityWay, or
 - https://github.com/isafmcl/VitalityWay/wiki/CT15-%E2%80%90-Cadastro-medico-combinacoes-CRM-e-nome
 - https://github.com/isafmcl/VitalityWay/wiki/CT16-%E2%80%90-Visualizacao-usuario-autenticado-vs-nao-autenticado
 - https://github.com/isafmcl/VitalityWay/wiki/CT17-%E2%80%90-Lembrete-consulta-ativa-vs-cancelada
-- [[CT18 - Recuperação senha email válido e inválido]]
+- https://github.com/isafmcl/VitalityWay/wiki/CT18-%E2%80%90-Historico-passadas-vs-futuras-vs-canceladas
 
 **Casos de Uso principais:**
 - UC01: Visualizar consultas agendadas
