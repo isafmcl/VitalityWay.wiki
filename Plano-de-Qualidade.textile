@@ -1,69 +1,71 @@
 # Plano de Qualidade
 
-O plano de qualidade do VitalityWay foi elaborado com base no modelo ISO/IEC 25010.
-Para cada característica de qualidade relevante, foram definidas metas mensuráveis
-para os **atributos específicos** (sub-características).
+O plano de qualidade do sistema VitalityWay – (Sistema de Gerenciamento de Consultas para Idosos) foi elaborado com base no modelo de qualidade da ISO/IEC 25010, que apresenta critérios utilizados para avaliar a qualidade de softwares.
+
+Para o desenvolvimento do VitalityWay, foram escolhidos alguns atributos de qualidade considerados mais importantes para o sistema, levando em conta principalmente o público que irá utilizar a aplicação, que são idosos e cuidadores.
 
 ---
 
-## 1. Usabilidade
+## 1. Atributos de Qualidade e Métodos de Validação
 
-| Atributo Específico | Meta |
-|---|---|
-| **Reconhecimento de adequação** | ≥ 80% dos usuários devem identificar a funcionalidade desejada na primeira tela sem ajuda |
-| **Capacidade de aprendizado** | Tempo médio para aprender a usar o sistema ≤ 5 minutos em teste com usuário real |
-| **Operabilidade** | Agendamento de consulta concluído em ≤ 3 passos/cliques |
-| **Acessibilidade** | Fonte mínima de 16px; contraste de cores ≥ 4.5:1 (padrão WCAG AA) |
+### 1.1 Usabilidade
 
----
+**Justificativa:**
+Como o sistema será utilizado por idosos, é muito importante que a interface seja simples, fácil de entender e de utilizar. Dessa forma, o usuário consegue acessar as funcionalidades sem dificuldade.
 
-## 2. Confiabilidade
-
-| Atributo Específico | Meta |
-|---|---|
-| **Disponibilidade** | Sistema disponível ≥ 95% do tempo (uptime medido mensalmente) |
-| **Tolerância a falhas** | Nenhuma consulta agendada deve ser perdida em caso de queda de conexão durante o preenchimento |
-| **Maturidade** | ≤ 3 falhas críticas registradas por versão entregue |
+| Meta | Método de Validação |
+|------|---------------------|
+| O usuário consegue agendar uma consulta em até 3 passos | Solicitar a um usuário que execute o agendamento e contar os passos necessários até a confirmação |
+| O tempo médio para aprender a utilizar o sistema deve ser menor que 5 minutos | Cronometrar o tempo até que o usuário realize a primeira tarefa sem assistência |
+| Os textos devem ser legíveis com tamanho mínimo de 16px | Inspecionar o CSS das telas principais e verificar o valor da propriedade `font-size` em cada elemento de texto |
 
 ---
 
-## 3. Eficiência de Desempenho
+### 1.2 Confiabilidade
 
-| Atributo Específico | Meta |
-|---|---|
-| **Comportamento em relação ao tempo** | Carregamento de qualquer tela ≤ 2 segundos em conexão 4G |
-| **Utilização de recursos** | Registro de consulta concluído em ≤ 3 segundos do lado do servidor |
+**Justificativa:**
+O sistema precisa funcionar de forma estável, evitando erros que possam causar perda de informações ou falhas no agendamento das consultas.
 
----
-
-## 4. Segurança
-
-| Atributo Específico | Meta |
-|---|---|
-| **Confidencialidade** | Todas as senhas armazenadas com hash bcrypt (custo mínimo 10) |
-| **Autenticidade** | 100% das rotas autenticadas devem rejeitar acessos sem token válido |
-| **Não-repúdio** | Todas as alterações de consulta devem registrar usuário responsável e timestamp |
+| Meta | Método de Validação |
+|------|---------------------|
+| Disponibilidade mínima de 95% | Registrar manualmente os períodos de indisponibilidade durante o ciclo de testes e calcular o percentual de uptime |
+| No máximo 3 falhas críticas por versão | Contabilizar os erros registrados como Issues de severidade crítica no GitHub ao longo dos testes da versão |
 
 ---
 
-## 2. Metodologia para Validação
+### 1.3 Eficiência de Desempenho
 
-Para verificar se os atributos estão sendo atendidos, serão utilizadas:
+**Justificativa:**
+O sistema deve responder rapidamente às ações do usuário, para que a navegação seja simples e não gere dificuldade durante o uso.
 
-- **Testes manuais** de funcionalidades com usuários simulando idosos e cuidadores
-- **Registro de erros** via GitHub Issues
-- **Observação de tempo de resposta** durante uso do sistema
-- **Revisão de código** para verificar criptografia e controle de acesso
+| Meta | Método de Validação |
+|------|---------------------|
+| Carregamento das páginas em até 2 segundos | Cronometrar o carregamento de cada tela principal em 3 execuções consecutivas e registrar a média |
+| Registro de uma consulta em menos de 3 segundos | Cronometrar o intervalo entre o clique em "Salvar" e a exibição da mensagem de confirmação |
 
 ---
 
-## 3. Métodos em Contexto Profissional
+### 1.4 Segurança
 
-Em ambiente profissional, práticas complementares incluiriam:
+**Justificativa:**
+Como o sistema pode armazenar dados pessoais e informações relacionadas à saúde, é importante garantir que apenas usuários autorizados tenham acesso às informações.
 
-- Testes automatizados (ex: Jest, Cypress)
-- Análise estática de código (ex: SonarQube)
-- Testes de carga (ex: JMeter)
-- Auditorias de segurança (OWASP)
+| Meta | Método de Validação |
+|------|---------------------|
+| Todas as áreas do sistema exigem login para acesso | Tentar acessar cada rota da aplicação sem estar autenticado e verificar se ocorre redirecionamento para a tela de login |
+| As senhas devem ser armazenadas com criptografia | Consultar diretamente o banco de dados e confirmar que o campo de senha não está armazenado em texto plano |
 
-Devido às limitações do projeto acadêmico, essas práticas não serão implementadas.
+---
+
+## 2. Métodos de medição e validação em contexto profissional
+
+Em um ambiente profissional de desenvolvimento de software, existem outras técnicas que poderiam ser utilizadas para avaliar a qualidade do sistema. Porém, devido às limitações de tempo e recursos do projeto acadêmico, essas práticas não serão aplicadas neste trabalho.
+
+Alguns exemplos são:
+
+- Testes automatizados, que verificam automaticamente se o sistema continua funcionando corretamente após alterações no código.
+- Uso de ferramentas de análise de qualidade de código, como SonarQube.
+- Testes de carga, que simulam vários usuários utilizando o sistema ao mesmo tempo.
+- Auditorias de segurança, realizadas por especialistas na área.
+
+Essas práticas são comuns em empresas de desenvolvimento de software e ajudam a garantir maior qualidade e segurança nos sistemas.
