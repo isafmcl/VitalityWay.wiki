@@ -21,7 +21,7 @@ Esta página centraliza os links para todos os casos de teste do VitalityWay, or
 
 ## Partição de Equivalência
 - https://github.com/isafmcl/VitalityWay/wiki/CT01-%E2%80%90-Cadastro-de-idoso-dados-validos
-- [[CT02 - Agendamento data válida e inválida]]
+- https://github.com/isafmcl/VitalityWay/wiki/CT02-%E2%80%90-Cadastro-de-idoso-campos-em-branco
 - [[CT03 - Login credenciais válidas e inválidas]]
 - [[CT04 - Histórico com e sem registros]]
 - [[CT05 - Visualização consultas futuras]]
