@@ -49,22 +49,23 @@ A FMEA (Failure Mode and Effects Analysis) identifica possíveis modos de falha 
 
 ---
 
-## Matriz FMEA — Severidade × Ocorrência
+Matriz FMEA — Severidade × Ocorrência
 
-A matriz posiciona cada modo de falha pela combinação de **Severidade (eixo Y)** e **Ocorrência (eixo X)**.
+A matriz posiciona cada modo de falha pela combinação de Severidade (eixo Y) e Ocorrência (eixo X).
 
-```
-S \ O |  1  |  2  |  3  |  4  |  5  |  6  |
-------|-----|-----|-----|-----|-----|-----|
-  10  |     | F4  |     |     |     |     |
-   9  |     |     |     |     | F1  |     |
-   8  |     |     |     | F2  | F3  |     |
-   7  |     |     | F10 |     | F7  | F6  |
-   6  |     |     |     |     |     |F5,F8|
-   5  |     |     |     |     | F9  |     |
-```
+> **Nota:** O RPN final leva em conta também a Detecção (D). A priorização definitiva deve seguir a tabela de RPN acima.
+
+| S \ O |  1  |  2  |  3   |  4  |    5    |    6    |
+|-------|-----|-----|------|-----|---------|---------|
+|  10   |     | F4  |      |     |         |         |
+|   9   |     |     |      |     | F1      |         |
+|   8   |     |     |      | F2  | F3      |         |
+|   7   |     |     | F10  |     | F7      | F6      |
+|   6   |     |     |      |     |         | F5, F8  |
+|   5   |     |     |      |     | F9      |         |
 
 **Legenda de risco:**
+
 - 🔴 **Alto (RPN ≥ 150):** F1, F2, F3, F5, F6 — ação imediata necessária
 - 🟡 **Médio (RPN 100–149):** F7, F8, F9, F10 — planejar ação em curto prazo
 - 🟢 **Baixo (RPN < 100):** F4 — monitorar
