@@ -36,7 +36,7 @@ Esta página centraliza os links para todos os casos de teste do VitalityWay, or
 
 ## Tabela de Decisão
 - https://github.com/isafmcl/VitalityWay/wiki/CT13-%E2%80%90-Login-combinacoes-email-e-senha
-- [[CT14 - Agendamento combinações campos obrigatórios]]
+- https://github.com/isafmcl/VitalityWay/wiki/CT14-%E2%80%90-Agendamento-combinacoes-campos-obrigatorios
 - [[CT15 - Cadastro idoso combinações campos obrigatórios]]
 - [[CT16 - CRM duplicado com e sem registro existente]]
 - [[CT17 - Cancelamento consulta e exibição na lista]]
