@@ -77,6 +77,4 @@ Resultado esperado: `400 — Senha obrigatória`
 Resultado esperado: `401 — Credenciais inválidas`
 
 
-<img width="1053" height="562" alt="image" src="https://github.com/user-attachments/assets/e7b49724-c5b1-41d3-b366-39d7e8db4d89" />
-<img width="311" height="395" alt="image" src="https://github.com/user-attachments/assets/7ad4ff5f-d4bc-4705-a1c8-0053995e78b3" />
 
