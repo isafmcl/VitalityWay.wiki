@@ -8,7 +8,7 @@
 |------|-------|
 | Ferramenta | Postman |
 | Ambiente | Local (localhost) |
-| Base URL | http://localhost:8080 |
+| Base URL | http://localhost:5000 |
 | Data de execução | 29/05/2026 |
 
 ## Casos de Teste e Evidências
