@@ -1,7 +1,7 @@
 # Implementação no Postman — Cadastro de Médico (POST /medicos)
 
 ## Configuração da Requisição
-**URL:** `POST http://localhost:8080/medicos`
+**URL:** `POST http://localhost:5000/medicos`
 
 **Headers**
 | Key | Value |
