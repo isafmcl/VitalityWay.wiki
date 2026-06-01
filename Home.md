@@ -47,7 +47,7 @@ Modelagem dividida entre os integrantes por técnica de teste de caixa-preta.
 **Tabela de Decisão (Guilherme)**
 - [CT13 — Login: combinações de email e senha](https://github.com/isafmcl/VitalityWay/wiki/CT13-%E2%80%90-Login-combinacoes-email-e-senha)
 - [CT14 — Agendamento: combinações de campos](https://github.com/isafmcl/VitalityWay/wiki/CT14-%E2%80%90-Agendamento-combinacoes-campos-obrigatorios)
-- [CT15 — Cadastro médico: combinações CRM/nome](https://github.com/isafmcl/VitalityWay/wiki/CT15-%E2%80%90-Cadastro-medico-combinacoes-CRM-e-nome)
+- [CT15 — Consultas: combinações CRM/nome](https://github.com/isafmcl/VitalityWay/wiki/CT15-%E2%80%90-Cadastro-medico-combinacoes-CRM-e-nome)
 - [CT16 — Visualização: autenticado vs não](https://github.com/isafmcl/VitalityWay/wiki/CT16-%E2%80%90-Visualizacao-usuario-autenticado-vs-nao-autenticado)
 - [CT17 — Lembrete: consulta ativa vs cancelada](https://github.com/isafmcl/VitalityWay/wiki/CT17-%E2%80%90-Lembrete-consulta-ativa-vs-cancelada)
 - [CT18 — Histórico: passadas/futuras/canceladas](https://github.com/isafmcl/VitalityWay/wiki/CT18-%E2%80%90-Historico-passadas-vs-futuras-vs-canceladas)
