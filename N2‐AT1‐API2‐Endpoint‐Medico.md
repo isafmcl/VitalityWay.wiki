@@ -1,4 +1,4 @@
-# Documentação do Endpoint — Agendamento de Consulta
+# Documentação do Endpoint — Agendamento de Consulta com médico
 
 ## Endpoint
 
