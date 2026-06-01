@@ -1,39 +1,45 @@
-# Implementação no Postman — Cadastro de Médico (POST /medicos)
+# Implementação no Postman — Agendamento de Consulta com medico (POST /consultas)
 
 ## Configuração da Requisição
-**URL:** `POST http://localhost:5000/medicos`
 
-**Headers**
-| Key | Value |
-|-----|-------|
-| Content-Type | application/json |
+**URL:** `POST http://127.0.0.1:5000/consultas`
+
+### Headers
+
+| Key           | Value            |
+| ------------- | ---------------- |
+| Content-Type  | application/json |
 | Authorization | Bearer {{token}} |
 
 > **Nota:** O `{{token}}` é obtido ao executar o CT01 do Login. Execute sempre o teste de Login primeiro para gerar o token.
 
 ---
 
-## CT01 — Cadastro válido
+## CT01 — Agendamento válido
 
-**Body (Request)**
-```json
+### Body (Request)
+
+```
 {
-  "nome": "Dr. Paulo Sauro",
-  "crm": "777888",
-  "especialidadeId": "e1"
+  "idosoId": "i1",
+  "medicoId": "m1",
+  "data": "2026-07-10",
+  "hora": "14:30",
+  "local": "UBS Centro"
 }
 ```
 
-**Testes (Postman - Scripts)**
-```javascript
+### Testes (Postman - Scripts)
+
+```
 pm.test("Status code deve ser 201", function () {
     pm.response.to.have.status(201);
 });
-pm.test("Mensagem: Médico cadastrado com sucesso", function () {
+pm.test("Mensagem: Consulta agendada com sucesso", function () {
     var json = pm.response.json();
-    pm.expect(json.mensagem).to.eql("Médico cadastrado com sucesso");
+    pm.expect(json.mensagem).to.eql("Consulta agendada com sucesso");
 });
-pm.test("Resposta contém ID do médico", function () {
+pm.test("Resposta contém ID da consulta", function () {
     var json = pm.response.json();
     pm.expect(json.dados).to.have.property("id");
 });
@@ -41,78 +47,92 @@ pm.test("Resposta contém ID do médico", function () {
 
 ---
 
-## CT02 — Nome vazio
+## CT02 — Data passada
 
-**Body (Request)**
-```json
+### Body (Request)
+
+```
 {
-  "nome": "",
-  "crm": "777888",
-  "especialidadeId": "e1"
+  "idosoId": "i1",
+  "medicoId": "m1",
+  "data": "2020-01-01",
+  "hora": "10:00",
+  "local": "UBS Centro"
 }
 ```
 
-**Testes (Postman - Scripts)**
-```javascript
+### Testes (Postman - Scripts)
+
+```
 pm.test("Status code deve ser 400", function () {
     pm.response.to.have.status(400);
 });
-pm.test("Mensagem: Nome obrigatório", function () {
+pm.test("Código de erro: DATA_INVALIDA", function () {
     var json = pm.response.json();
-    pm.expect(json.mensagem).to.eql("Nome obrigatório");
+    pm.expect(json.codigoErro).to.eql("DATA_INVALIDA");
 });
 ```
 
 ---
 
-## CT03 — CRM inválido (com letras)
+## CT03 — Data com formato inválido
 
-**Body (Request)**
-```json
+### Body (Request)
+
+```
 {
-  "nome": "Dr. Teste",
-  "crm": "AB1234",
-  "especialidadeId": "e1"
+  "idosoId": "i1",
+  "medicoId": "m1",
+  "data": "10/07/2026",
+  "hora": "10:00",
+  "local": "UBS Centro"
 }
 ```
 
-**Testes (Postman - Scripts)**
-```javascript
+### Testes (Postman - Scripts)
+
+```
 pm.test("Status code deve ser 400", function () {
     pm.response.to.have.status(400);
 });
-pm.test("Mensagem: CRM inválido", function () {
+pm.test("Código de erro: DATA_INVALIDA", function () {
     var json = pm.response.json();
-    pm.expect(json.mensagem).to.eql("CRM inválido");
+    pm.expect(json.codigoErro).to.eql("DATA_INVALIDA");
 });
 ```
 
 ---
 
-## CT04 — Especialidade vazia
+## CT04 — Sem autorização (sem token)
 
-**Body (Request)**
-```json
+### Body (Request)
+
+```
 {
-  "nome": "Dr. Teste",
-  "crm": "777999",
-  "especialidadeId": ""
+  "idosoId": "i1",
+  "medicoId": "m1",
+  "data": "2026-07-10",
+  "hora": "14:30",
+  "local": "UBS Centro"
 }
 ```
 
-**Testes (Postman - Scripts)**
-```javascript
-pm.test("Status code deve ser 400", function () {
-    pm.response.to.have.status(400);
+> Enviado **sem** o header `Authorization`.
+
+### Testes (Postman - Scripts)
+
+```
+pm.test("Status code deve ser 401", function () {
+    pm.response.to.have.status(401);
 });
-pm.test("Mensagem: Especialidade obrigatória", function () {
+pm.test("Código de erro: NAO_AUTORIZADO", function () {
     var json = pm.response.json();
-    pm.expect(json.mensagem).to.eql("Especialidade obrigatória");
+    pm.expect(json.codigoErro).to.eql("NAO_AUTORIZADO");
 });
 ```
 
 ---
 
 ## Arquivo da coleção
-A coleção completa do Postman está disponível em:
-`tests/api/VitalityWay_API_Tests.postman_collection.json`
+
+A coleção completa do Postman está disponível em: `tests/api/VitalityWay_API_Tests.postman_collection.json`
