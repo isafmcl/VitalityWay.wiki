@@ -6,7 +6,7 @@ O VitalityWay tem como objetivo facilitar o gerenciamento de consultas médicas 
 
 ---
 
-## 📋 Documentação do Projeto
+## Documentação do Projeto
 
 1. [Objetivo Geral](https://github.com/isafmcl/VitalityWay/wiki/Objetivo-Geral)
 2. [Objetivos Específicos](https://github.com/isafmcl/VitalityWay/wiki/Objetivos-Espec%C3%ADficos)
@@ -17,14 +17,13 @@ O VitalityWay tem como objetivo facilitar o gerenciamento de consultas médicas 
 
 ---
 
-## 🧩 Modelagem
-
+## Modelagem
 - [Modelagem do Sistema (UML)](https://github.com/isafmcl/VitalityWay/wiki/Modelagem)
 - [Modelo de Caso de Teste (template)](https://github.com/isafmcl/VitalityWay/wiki/Modelo-de-caso-de-teste)
 
 ---
 
-## ⚠️ Análise de Riscos
+## Análise de Riscos
 
 - [FMEA](https://github.com/isafmcl/VitalityWay/wiki/FMEA)
 - [Controle de Risco (ações TF)](https://github.com/isafmcl/VitalityWay/wiki/Controle-de-Risco)
@@ -32,7 +31,7 @@ O VitalityWay tem como objetivo facilitar o gerenciamento de consultas médicas 
 
 ---
 
-## 🧪 Casos de Teste Modelados (PE · BVA · TD)
+## Casos de Teste Modelados (PE · BVA · TD)
 
 Modelagem dividida entre os integrantes por técnica de teste de caixa-preta.
 
@@ -56,7 +55,7 @@ Modelagem dividida entre os integrantes por técnica de teste de caixa-preta.
 
 ---
 
-## 🔌 N2 AT1 — Testes de API (Postman)
+## N2 AT1 — Testes de API (Postman)
 
 **API1 — Login (Isabelle)** · [Endpoint](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API1%E2%80%90Endpoint) · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API1%E2%80%90Modelagem) · [Postman](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API1%E2%80%90Postman) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API1%E2%80%90Relatorio)
 
@@ -69,7 +68,7 @@ Modelagem dividida entre os integrantes por técnica de teste de caixa-preta.
 
 ---
 
-## 🖥️ N2 AT1 — Testes de Interface (Robot Framework)
+##  N2 AT1 — Testes de Interface (Robot Framework)
 
 **UI1 — Login (Isabelle)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI1%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI1%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI1%E2%80%90Relatorio)
 
