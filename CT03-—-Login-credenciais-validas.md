@@ -37,14 +37,10 @@ Verificar que o usuário consegue autenticar com e-mail e senha corretos.
 
 ---
 
-## Resultado Esperado
-
-Usuário autenticado e redirecionado para a tela inicial do sistema.
-
 ## Resultado Obtido
 
-A preencher após execução.
+Usuário autenticado e redirecionado para a tela inicial. Validado em três frentes: API (Postman — API1 Login, 200 OK), interface (Robot — UI1 Login) e teste de API da Leticia (CT11), todos em 29/05/2026.
 
 ## Status
 
-- [x] Pendente
+> ✅ **Aprovado** — validado via API e interface
