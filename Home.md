@@ -1,15 +1,90 @@
 # Bem-vindo à Wiki do VitalityWay! 👴
 
-O VitalityWay é um sistema de gerenciamento de consultas médicas para idosos, promovendo organização, autonomia e melhor acompanhamento da saúde.
+O VitalityWay tem como objetivo facilitar o gerenciamento de consultas médicas de idosos, promovendo organização, autonomia e melhor acompanhamento da saúde.
 
-## Sumário de Documentação
+**Equipe:** Isabelle · Guilherme · Leticia
 
-1. [Objetivo Geral](Objetivo-Geral)
-2. [Objetivos Específicos](Objetivos-Específicos)
-3. [Regras de Negócio](Regras-de-Negócio)
-4. [Histórias de Usuário](Histórias-de-Usuário)
-5. [Requisitos Funcionais e Critérios de Aceitação](Requisitos-Funcionais-e-Critérios-de-Aceitação)
-6. [Modelagem](Modelagem)
-7. [Plano de Qualidade](Plano-de-Qualidade)
-8. [Rastreabilidade](Rastreabilidade)
-9. [FMEA](FMEA)
+---
+
+## 📋 Documentação do Projeto
+
+1. [Objetivo Geral](https://github.com/isafmcl/VitalityWay/wiki/Objetivo-Geral)
+2. [Objetivos Específicos](https://github.com/isafmcl/VitalityWay/wiki/Objetivos-Espec%C3%ADficos)
+3. [Regras de Negócio](https://github.com/isafmcl/VitalityWay/wiki/Regras-de-Neg%C3%B3cio)
+4. [Histórias de Usuário](https://github.com/isafmcl/VitalityWay/wiki/Hist%C3%B3rias-de-Usu%C3%A1rio)
+5. [Requisitos Funcionais e Critérios de Aceitação](https://github.com/isafmcl/VitalityWay/wiki/Requisitos-Funcionais-e-Crit%C3%A9rios-de-Aceita%C3%A7%C3%A3o)
+6. [Plano de Qualidade](https://github.com/isafmcl/VitalityWay/wiki/Plano-de-Qualidade)
+
+---
+
+## 🧩 Modelagem
+
+- [Modelagem do Sistema (UML)](https://github.com/isafmcl/VitalityWay/wiki/Modelagem)
+- [Modelo de Caso de Teste (template)](https://github.com/isafmcl/VitalityWay/wiki/Modelo-de-caso-de-teste)
+
+---
+
+## ⚠️ Análise de Riscos
+
+- [FMEA](https://github.com/isafmcl/VitalityWay/wiki/FMEA)
+- [Controle de Risco (ações TF)](https://github.com/isafmcl/VitalityWay/wiki/Controle-de-Risco)
+- [Monitoramento: Rastreabilidade](https://github.com/isafmcl/VitalityWay/wiki/Monitoramento:-Rastreabilidade)
+
+---
+
+## 🧪 Casos de Teste Modelados (PE · BVA · TD)
+
+Modelagem dividida entre os integrantes por técnica de teste de caixa-preta.
+
+**Partição de Equivalência (Leticia)**
+- [CT01 — Cadastro de idoso: dados válidos](https://github.com/isafmcl/VitalityWay/wiki/CT01-%E2%80%90-Cadastro-de-idoso-dados-validos)
+- [CT02 — Cadastro de idoso: campos em branco](https://github.com/isafmcl/VitalityWay/wiki/CT02-%E2%80%90-Cadastro-de-idoso-campos-em-branco)
+- [CT03 — Login: credenciais válidas](https://github.com/isafmcl/VitalityWay/wiki/CT03-%E2%80%94-Login-credenciais-validas)
+- [CT04 — Login: senha incorreta](https://github.com/isafmcl/VitalityWay/wiki/CT04-%E2%80%94%E2%80%90-Login-senha-incorreta)
+- [CT05 — Agendamento: data futura válida](https://github.com/isafmcl/VitalityWay/wiki/CT05-%E2%80%94-Agendamento-data-futura-valida)
+- [CT06 — Agendamento: data no passado](https://github.com/isafmcl/VitalityWay/wiki/CT06-%E2%80%94--Agendamento-data-no-passado)
+
+**Análise de Valor de Borda (Isabelle)**
+- [CT07 — Agendamento: data exatamente hoje](https://github.com/isafmcl/VitalityWay/wiki/CT07-%E2%80%94%E2%80%90-Agendamento-data-exatamente-hoje)
+- [CT08 — Agendamento: data exatamente amanhã](https://github.com/isafmcl/VitalityWay/wiki/CT08-%E2%80%90-Agendamento-data-exatamente-amanha)
+- [CT09 — Tamanho de fonte 16px](https://github.com/isafmcl/VitalityWay/wiki/CT09-%E2%80%90-Tamanho-de-fonte-16px)
+- [CT10 — Tamanho de fonte 15px](https://github.com/isafmcl/VitalityWay/wiki/CT10-%E2%80%90-Tamanho-de-fonte-15px)
+- [CT11 — Lembrete 24h antes](https://github.com/isafmcl/VitalityWay/wiki/CT11-%E2%80%90-Lembrete-24h-antes)
+- [CT12 — Lembrete 23h antes](https://github.com/isafmcl/VitalityWay/wiki/CT12-%E2%80%90-Lembrete-23h-antes)
+
+**Tabela de Decisão (Guilherme)**
+- [CT13 — Login: combinações de email e senha](https://github.com/isafmcl/VitalityWay/wiki/CT13-%E2%80%90-Login-combinacoes-email-e-senha)
+- [CT14 — Agendamento: combinações de campos](https://github.com/isafmcl/VitalityWay/wiki/CT14-%E2%80%90-Agendamento-combinacoes-campos-obrigatorios)
+- [CT15 — Cadastro médico: combinações CRM/nome](https://github.com/isafmcl/VitalityWay/wiki/CT15-%E2%80%90-Cadastro-medico-combinacoes-CRM-e-nome)
+- [CT16 — Visualização: autenticado vs não](https://github.com/isafmcl/VitalityWay/wiki/CT16-%E2%80%90-Visualizacao-usuario-autenticado-vs-nao-autenticado)
+- [CT17 — Lembrete: consulta ativa vs cancelada](https://github.com/isafmcl/VitalityWay/wiki/CT17-%E2%80%90-Lembrete-consulta-ativa-vs-cancelada)
+- [CT18 — Histórico: passadas/futuras/canceladas](https://github.com/isafmcl/VitalityWay/wiki/CT18-%E2%80%90-Historico-passadas-vs-futuras-vs-canceladas)
+
+---
+
+## 🔌 N2 AT1 — Testes de API (Postman) · Isabelle
+
+**API1 — Login** · [Endpoint](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API1%E2%80%90Endpoint) · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API1%E2%80%90Modelagem) · [Postman](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API1%E2%80%90Postman) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API1%E2%80%90Relatorio)
+
+**API2 — Cadastro de Médico** · [Endpoint](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Endpoint%E2%80%90Medico) · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Modelagem%E2%80%90Medico) · [Postman](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Postman%E2%80%90Medico) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Relatorio%E2%80%90Medico)
+
+---
+
+## 🖥️ N2 AT1 — Testes de Interface (Robot Framework)
+
+**UI1 — Login (Isabelle)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI1%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI1%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI1%E2%80%90Relatorio)
+
+**UI2 — Agendamento (Isabelle)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI2%E2%80%90Agendamento%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI2%E2%80%90Agendamento%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI2%E2%80%90Agendamento%E2%80%90Relatorio)
+
+**UI3 — Cadastro de Usuário (Guilherme)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI3%E2%80%90CadastroUsuario%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI3%E2%80%90CadastroUsuario%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI3%E2%80%90CadastroUsuario%E2%80%90Relatorio)
+
+**UI4 — Cadastro de Médico (Guilherme)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI4%E2%80%90CadastroMedico%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI4%E2%80%90CadastroMedico%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI4%E2%80%90CadastroMedico%E2%80%90Relatorio)
+
+---
+
+## 👤 Testes de Execução da Leticia (API e Robot)
+
+- [CT11 — API Login credenciais válidas](https://github.com/isafmcl/VitalityWay/wiki/CT11-%E2%80%94-API-Login-credenciais-v%C3%A1lidas)
+- [CT12 — API Agendamento consulta válida](https://github.com/isafmcl/VitalityWay/wiki/CT12-%E2%80%94-API-Agendamento-consulta-v%C3%A1lida)
+- [CT13 — Robot Login credenciais válidas](https://github.com/isafmcl/VitalityWay/wiki/CT13-%E2%80%94-Robot-Login-credenciais-v%C3%A1lidas)
+- [CT14 — Robot Agendamento consulta válida](https://github.com/isafmcl/VitalityWay/wiki/CT14-%E2%80%94-Robot-Agendamento-consulta-v%C3%A1lida)
