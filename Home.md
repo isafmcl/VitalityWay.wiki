@@ -2,7 +2,7 @@
 
 O VitalityWay tem como objetivo facilitar o gerenciamento de consultas médicas de idosos, promovendo organização, autonomia e melhor acompanhamento da saúde.
 
-**Equipe:** Isabelle · Guilherme
+**Equipe:** Isabelle · Guilherme · Leticia
 
 ---
 
