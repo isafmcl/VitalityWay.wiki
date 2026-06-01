@@ -47,7 +47,7 @@ Modelagem dividida entre os integrantes por técnica de teste de caixa-preta.
 **Tabela de Decisão (Guilherme)**
 - [CT13 — Login: combinações de email e senha](https://github.com/isafmcl/VitalityWay/wiki/CT13-%E2%80%90-Login-combinacoes-email-e-senha)
 - [CT14 — Agendamento: combinações de campos](https://github.com/isafmcl/VitalityWay/wiki/CT14-%E2%80%90-Agendamento-combinacoes-campos-obrigatorios)
-- [CT15 — Consultas: combinações CRM/nome](https://github.com/isafmcl/VitalityWay/wiki/CT15-%E2%80%90-Cadastro-medico-combinacoes-CRM-e-nome)
+- [CT15 — Cadastro médico: combinações CRM/nome](https://github.com/isafmcl/VitalityWay/wiki/CT15-%E2%80%90-Cadastro-medico-combinacoes-CRM-e-nome)
 - [CT16 — Visualização: autenticado vs não](https://github.com/isafmcl/VitalityWay/wiki/CT16-%E2%80%90-Visualizacao-usuario-autenticado-vs-nao-autenticado)
 - [CT17 — Lembrete: consulta ativa vs cancelada](https://github.com/isafmcl/VitalityWay/wiki/CT17-%E2%80%90-Lembrete-consulta-ativa-vs-cancelada)
 - [CT18 — Histórico: passadas/futuras/canceladas](https://github.com/isafmcl/VitalityWay/wiki/CT18-%E2%80%90-Historico-passadas-vs-futuras-vs-canceladas)
@@ -60,7 +60,6 @@ Modelagem dividida entre os integrantes por técnica de teste de caixa-preta.
 
 **API1 — Login (Isabelle)** · [Endpoint](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API1%E2%80%90Endpoint) · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API1%E2%80%90Modelagem) · [Postman](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API1%E2%80%90Postman) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API1%E2%80%90Relatorio)
 
-**API2 — Cadastro de Médico (Isabelle)** · [Endpoint](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Endpoint%E2%80%90Medico) · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Modelagem%E2%80%90Medico) · [Postman](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Postman%E2%80%90Medico) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Relatorio%E2%80%90Medico)
 
 **API3 — Especialidades (Guilherme)** · [Endpoint](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API3%E2%80%90Endpoint%E2%80%90Especialidades) · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API3%E2%80%90Modelagem%E2%80%90Especialidades) · [Postman](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API3%E2%80%90Postman%E2%80%90Especialidades) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API3%E2%80%90Relatorio%E2%80%90Especialidades)
 
