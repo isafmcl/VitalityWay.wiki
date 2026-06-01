@@ -39,14 +39,10 @@ Verificar que o sistema aceita o agendamento quando todos os campos estão preen
 
 ---
 
-## Resultado Esperado
-
-Consulta salva com sucesso e mensagem de confirmação exibida ao usuário.
-
 ## Resultado Obtido
 
-A preencher após execução.
+Consulta agendada com sucesso e mensagem de confirmação exibida, conforme execução automatizada (Robot — UI2 Agendamento CT03) e teste de API da Leticia (CT12), em 29/05/2026.
 
 ## Status
 
-- [x] Pendente
+> ✅ **Aprovado** — validado via API e interface
