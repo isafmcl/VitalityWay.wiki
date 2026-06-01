@@ -1,79 +1,84 @@
-# Documentação do Endpoint — Cadastro de Médico
+# Documentação do Endpoint — Agendamento de Consulta
 
 ## Endpoint
-`POST /medicos`
+
+`POST /consultas`
 
 ## Descrição
-Registra um novo médico no sistema VitalityWay, vinculado a uma especialidade previamente cadastrada. Requer autenticação via token Bearer.
+
+Registra um novo agendamento de consulta no sistema VitalityWay, vinculando um idoso a um médico em uma data, hora e local. Requer autenticação via token Bearer.
 
 ## Requisição
 
 **Headers**
-| Key | Value |
-|-----|-------|
-| Content-Type | application/json |
-| Authorization | Bearer {token} |
+
+| Key           | Value            |
+| ------------- | ---------------- |
+| Content-Type  | application/json |
+| Authorization | Bearer {token}   |
 
 **Body**
-```json
+
+```
 {
-  "nome": "string",
-  "crm": "string (6 ou 7 dígitos numéricos)",
-  "especialidadeId": "string (ID de especialidade existente)"
+  "idosoId": "string (ID de idoso existente)",
+  "medicoId": "string (ID de médico existente)",
+  "data": "string (YYYY-MM-DD, hoje ou futuro)",
+  "hora": "string (HH:MM)",
+  "local": "string"
 }
 ```
 
 ## Respostas
 
-### 201 — Médico cadastrado com sucesso
-```json
+### 201 — Consulta agendada com sucesso
+
+```
 {
   "status": "sucesso",
-  "mensagem": "Médico cadastrado com sucesso",
+  "mensagem": "Consulta agendada com sucesso",
   "dados": {
-    "id": "4742071e-8ea6-4c52-93c9-c93a256aff53",
-    "nome": "Dr. Paulo Sauro",
-    "crm": "777888",
-    "especialidadeId": "e1"
+    "id": "a529a35f-08a9-4044-a9ef-2172b59544f2",
+    "idosoId": "i1",
+    "medicoId": "m1",
+    "data": "2026-07-10",
+    "hora": "14:30",
+    "local": "UBS Centro",
+    "observacoes": "",
+    "status": "agendada"
   }
 }
 ```
 
-### 400 — Nome obrigatório
-```json
+### 400 — Data inválida (data no passado)
+
+```
 {
   "status": "erro",
-  "mensagem": "Nome obrigatório",
-  "codigoErro": "NOME_OBRIGATORIO",
-  "timestamp": "2026-05-29T20:07:47Z"
+  "mensagem": "Data deve ser hoje ou no futuro",
+  "codigoErro": "DATA_INVALIDA",
+  "timestamp": "2026-06-01T21:29:00Z"
 }
 ```
 
-### 400 — CRM inválido
-```json
-{
-  "status": "erro",
-  "mensagem": "CRM inválido",
-  "codigoErro": "CRM_INVALIDO",
-  "timestamp": "2026-05-29T20:08:25Z"
-}
-```
+### 400 — Data inválida (formato incorreto)
 
-### 400 — Especialidade obrigatória
-```json
+```
 {
   "status": "erro",
-  "mensagem": "Especialidade obrigatória",
-  "codigoErro": "ESPECIALIDADE_OBRIGATORIA",
-  "timestamp": "2026-05-29T20:08:46Z"
+  "mensagem": "Data deve ser hoje ou no futuro",
+  "codigoErro": "DATA_INVALIDA",
+  "timestamp": "2026-06-01T21:31:11Z"
 }
 ```
 
 ### 401 — Não autorizado
-```json
+
+```
 {
   "status": "erro",
   "mensagem": "Token inválido ou ausente",
-  "codigoErro": "NAO_AUTORIZADO"
+  "codigoErro": "NAO_AUTORIZADO",
+  "timestamp": "2026-06-01T21:32:05Z"
 }
 ```
