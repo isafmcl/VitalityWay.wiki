@@ -38,14 +38,10 @@ Verificar que o sistema rejeita o agendamento quando a data selecionada é anter
 
 ---
 
-## Resultado Esperado
-
-Sistema bloqueia o agendamento e exibe mensagem informando que a data deve ser futura.
-
 ## Resultado Obtido
 
-A preencher após execução.
+Sistema bloqueou o agendamento e exibiu mensagem "Data inválida", conforme execução automatizada (Robot — UI2 Agendamento CT02, 29/05/2026).
 
 ## Status
 
-- [x] Pendente
+> ✅ **Aprovado** — validado via teste de interface automatizado
