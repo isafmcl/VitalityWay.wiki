@@ -1,62 +1,80 @@
-# Modelagem — Teste de API 2: Cadastro de Médico
+# Modelagem — Teste de API: Agendamento de Consulta com médico
 
-**Endpoint:** `POST /medicos`
+**Endpoint:** `POST /consultas`
 
 **Técnica: Tabela de Decisão**
 
 ## Condições analisadas
 
-| Condição / Regra | CT01 | CT02 | CT03 | CT04 |
-|------------------|:----:|:----:|:----:|:----:|
-| C1 — Nome preenchido | S | **N** | S | S |
-| C2 — CRM válido (6–7 dígitos numéricos) | S | S | **N** | S |
-| C3 — Especialidade informada | S | S | S | **N** |
-| **Resultado esperado** | **201 Cadastrado** | **400 Nome obrigatório** | **400 CRM inválido** | **400 Especialidade obrigatória** |
+| Condição / Regra                        | CT01             | CT02                  | CT03                  | CT04                   |
+| --------------------------------------- | ---------------- | --------------------- | --------------------- | ---------------------- |
+| C1 — Token válido presente              | S                | S                     | S                     | **N**                  |
+| C2 — Data é hoje ou no futuro           | S                | **N**                 | S                     | —                      |
+| C3 — Data em formato válido (YYYY-MM-DD)| S                | S                     | **N**                 | —                      |
+| **Resultado esperado**                  | **201 Agendada** | **400 Data inválida** | **400 Data inválida** | **401 Não autorizado** |
 
 ## Casos de Teste Derivados
 
-**CT01 — Todas as condições verdadeiras (cadastro válido)**
-```json
+**CT01 — Todas as condições verdadeiras (agendamento válido)**
+
+```
 {
-  "nome": "Dr. Paulo Sauro",
-  "crm": "777888",
-  "especialidadeId": "e1"
+  "idosoId": "i1",
+  "medicoId": "m1",
+  "data": "2026-07-10",
+  "hora": "14:30",
+  "local": "UBS Centro"
 }
 ```
-Resultado esperado: `201 — Médico cadastrado com sucesso`
+
+Resultado esperado: `201 — Consulta agendada com sucesso`
 
 ---
 
-**CT02 — C1 falsa: nome vazio**
-```json
+**CT02 — C2 falsa: data no passado**
+
+```
 {
-  "nome": "",
-  "crm": "777888",
-  "especialidadeId": "e1"
+  "idosoId": "i1",
+  "medicoId": "m1",
+  "data": "2020-01-01",
+  "hora": "10:00",
+  "local": "UBS Centro"
 }
 ```
-Resultado esperado: `400 — Nome obrigatório`
+
+Resultado esperado: `400 — Data inválida`
 
 ---
 
-**CT03 — C2 falsa: CRM com letras**
-```json
+**CT03 — C3 falsa: data em formato inválido**
+
+```
 {
-  "nome": "Dr. Teste",
-  "crm": "AB1234",
-  "especialidadeId": "e1"
+  "idosoId": "i1",
+  "medicoId": "m1",
+  "data": "10/07/2026",
+  "hora": "10:00",
+  "local": "UBS Centro"
 }
 ```
-Resultado esperado: `400 — CRM inválido`
+
+Resultado esperado: `400 — Data inválida`
 
 ---
 
-**CT04 — C3 falsa: especialidade vazia**
-```json
+**CT04 — C1 falsa: requisição sem token**
+
+```
 {
-  "nome": "Dr. Teste",
-  "crm": "777999",
-  "especialidadeId": ""
+  "idosoId": "i1",
+  "medicoId": "m1",
+  "data": "2026-07-10",
+  "hora": "14:30",
+  "local": "UBS Centro"
 }
 ```
-Resultado esperado: `400 — Especialidade obrigatória`
+
+(enviado **sem** o header Authorization)
+
+Resultado esperado: `401 — Não autorizado`
