@@ -38,14 +38,10 @@ Verificar que o sistema bloqueia o cadastro quando os campos obrigatórios estã
 
 ---
 
-## Resultado Esperado
-
-Sistema bloqueia o envio e exibe mensagem de erro indicando os campos obrigatórios não preenchidos.
-
 ## Resultado Obtido
 
-A preencher após execução.
+Sistema bloqueou o envio e exibiu mensagens de validação para os campos obrigatórios, conforme execução automatizada (Robot Framework — UI3 Cadastro de Usuário: nome, e-mail e senha inválidos, 30/05/2026).
 
 ## Status
 
-- [x] Pendente
+> ✅ **Aprovado** — validado via teste de interface automatizado
