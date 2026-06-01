@@ -60,12 +60,12 @@ Modelagem dividida entre os integrantes por técnica de teste de caixa-preta.
 
 **API1 — Login (Isabelle)** · [Endpoint](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API1%E2%80%90Endpoint) · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API1%E2%80%90Modelagem) · [Postman](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API1%E2%80%90Postman) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API1%E2%80%90Relatorio)
 
+**API2 — Agendamento de consulta com médico (Isabelle)** · [Endpoint](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Endpoint%E2%80%90Medico) · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Modelagem%E2%80%90Medico) · [Postman](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Postman%E2%80%90Medico) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Relatorio%E2%80%90Medico)
 
 **API3 — Especialidades (Guilherme)** · [Endpoint](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API3%E2%80%90Endpoint%E2%80%90Especialidades) · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API3%E2%80%90Modelagem%E2%80%90Especialidades) · [Postman](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API3%E2%80%90Postman%E2%80%90Especialidades) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API3%E2%80%90Relatorio%E2%80%90Especialidades)
 
 **API4 — Idosos (Guilherme)** · [Endpoint](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API4%E2%80%90Endpoint%E2%80%90Idosos) · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API4%E2%80%90Modelagem%E2%80%90Idosos) · [Postman](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API4%E2%80%90Postman%E2%80%90Idosos) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API4%E2%80%90Relatorio%E2%80%90Idosos)
 
-**API5 — Agendamento de Consulta (Isabelle)** · [Endpoint](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API5%E2%80%90Endpoint%E2%80%90Agendamento) · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API5%E2%80%90Modelagem%E2%80%90Agendamento) · [Postman](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API5%E2%80%90Postman%E2%80%90Agendamento) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API5%E2%80%90Relatorio%E2%80%90Agendamento)
 
 ---
 
