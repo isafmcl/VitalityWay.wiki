@@ -37,14 +37,10 @@ Verificar que o sistema rejeita o login com senha errada e exibe mensagem adequa
 
 ---
 
-## Resultado Esperado
-
-Sistema exibe mensagem de erro e não realiza o login.
-
 ## Resultado Obtido
 
-A preencher após execução.
+Sistema exibiu mensagem "Credenciais inválidas" e não realizou o login, conforme execução na API (Postman — API1, 401) e na interface (Robot — UI1 CT04), em 29/05/2026.
 
 ## Status
 
-- [x] Pendente
+> ✅ **Aprovado** — validado via API e interface
