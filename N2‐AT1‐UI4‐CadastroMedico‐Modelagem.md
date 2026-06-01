@@ -20,4 +20,4 @@ A tela de cadastro de médico possui os campos Nome, CRM e Especialidade. O sist
 |---------|---------|---------|
 | CT01 | 987654 | Médico cadastrado com sucesso |
 
-> Para o caso de teste executado, os demais campos (Nome e Especialidade) são preenchidos corretamente para isolar o campo CRM como único fator de teste.[text](url)
+> Para o caso de teste executado, os demais campos (Nome e Especialidade) são preenchidos corretamente para isolar o campo CRM como único fator de teste.
