@@ -44,8 +44,8 @@ Idoso cadastrado com sucesso e mensagem de confirmação exibida na tela.
 
 ## Resultado Obtido
 
-A preencher após execução.
+Cadastro realizado com sucesso e mensagem de confirmação exibida na tela, conforme validado na execução automatizada (Robot Framework — UI3 Cadastro de Usuário, 30/05/2026).
 
 ## Status
 
-- [x] Pendente
+> ✅ **Aprovado** — validado via teste de interface automatizado
