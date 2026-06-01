@@ -1,4 +1,4 @@
-# Relatório de Execução — Teste de API: Agendamento de Consulta
+# Relatório de Execução — Teste de API: Agendamento de Consulta com medico
 
 ## Endpoint testado
 
