@@ -34,5 +34,3 @@ A API retornou o status HTTP 401 Unauthorized.
 }
 ```
 
-![alt](url)
-<img width="1600" height="899" alt="image" src="https://github.com/user-attachments/assets/05fad879-f8c9-4949-8080-02067bf858dc" />
