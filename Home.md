@@ -73,21 +73,12 @@ N2 AT1 — Testes de API (Postman)
 
 ---
 
+
 ##  N2 AT1 — Testes de Interface (Robot Framework)
 
 **UI1 — Login (Isabelle)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI1%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI1%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI1%E2%80%90Relatorio)
 
-**UI2 — Agendamento (Isabelle)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI2%E2%80%90Agendamento%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI2%E2%80%90Agendamento%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI2%E2%80%90Agendamento%E2%80%90Relatorio)
-
-**UI3 — Cadastro de Usuário (Guilherme)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI3%E2%80%90CadastroUsuario%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI3%E2%80%90CadastroUsuario%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI3%E2%80%90CadastroUsuario%E2%80%90Relatorio)
-
-**UI4 — Cadastro de Médico (Guilherme)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI4%E2%80%90CadastroMedico%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI4%E2%80%90CadastroMedico%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI4%E2%80%90CadastroMedico%E2%80%90Relatorio)
-
-## 🖥️ N2 AT1 — Testes de Interface (Robot Framework)
-
-**UI1 — Login (Isabelle)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI1%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI1%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI1%E2%80%90Relatorio)
-
-**UI2 — Agendamento (Isabelle)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI2%E2%80%90Agendamento%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI2%E2%80%90Agendamento%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI2%E2%80%90Agendamento%E2%80%90Relatorio)
+**UI2 — Consultas (Isabelle)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI2%E2%80%90Agendamento%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI2%E2%80%90Agendamento%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI2%E2%80%90Agendamento%E2%80%90Relatorio)
 
 **UI3 — Cadastro de Usuário (Guilherme)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI3%E2%80%90CadastroUsuario%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI3%E2%80%90CadastroUsuario%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI3%E2%80%90CadastroUsuario%E2%80%90Relatorio)
 
