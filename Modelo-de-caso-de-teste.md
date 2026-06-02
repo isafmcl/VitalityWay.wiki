@@ -6,8 +6,6 @@ Esta página define o **template padrão** para documentação de casos de teste
 
 ## Template
 
-> Copie a estrutura abaixo ao criar uma nova página de caso de teste.
-
 ---
 
 **# CT[XX] — [Nome do Caso de Teste]**
