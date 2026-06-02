@@ -83,4 +83,16 @@ N2 AT1 — Testes de API (Postman)
 
 **UI4 — Cadastro de Médico (Guilherme)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI4%E2%80%90CadastroMedico%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI4%E2%80%90CadastroMedico%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI4%E2%80%90CadastroMedico%E2%80%90Relatorio)
 
-UI — Login com credenciais inválidas e sem token (Leticia)** · [Código Robot](https://github.com/isafmcl/VitalityWay/tree/main/tests/robot)
+## 🖥️ N2 AT1 — Testes de Interface (Robot Framework)
+
+**UI1 — Login (Isabelle)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI1%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI1%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI1%E2%80%90Relatorio)
+
+**UI2 — Agendamento (Isabelle)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI2%E2%80%90Agendamento%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI2%E2%80%90Agendamento%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI2%E2%80%90Agendamento%E2%80%90Relatorio)
+
+**UI3 — Cadastro de Usuário (Guilherme)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI3%E2%80%90CadastroUsuario%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI3%E2%80%90CadastroUsuario%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI3%E2%80%90CadastroUsuario%E2%80%90Relatorio)
+
+**UI4 — Cadastro de Médico (Guilherme)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI4%E2%80%90CadastroMedico%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI4%E2%80%90CadastroMedico%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI4%E2%80%90CadastroMedico%E2%80%90Relatorio)
+
+**UI5 — Cadastro de Médico sem Autenticação (Leticia)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/UI5-%E2%80%94-Cadastro-de-M%C3%A9dico-sem-Aute-%E2%80%94-Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/UI5-%E2%80%94-Cadastro-de-M%C3%A9dico-sem-Aute-%E2%80%94-Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/UI5-%E2%80%94-Cadastro-de-M%C3%A9dico-sem-Aute-%E2%80%94-Relat%C3%B3rio)
+
+**UI6 — Logoff com Sucesso (Leticia)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/UI6-%E2%80%94-Logoff-com-Sucesso-%E2%80%94-Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/UI6-%E2%80%94-Logoff-com-Sucesso-%E2%80%94-Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/UI6-%E2%80%94-Logoff-com-Sucesso-%E2%80%94-Relat%C3%B3rio)
