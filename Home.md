@@ -84,3 +84,5 @@ N2 AT1 — Testes de API (Postman)
 **UI3 — Cadastro de Usuário (Guilherme)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI3%E2%80%90CadastroUsuario%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI3%E2%80%90CadastroUsuario%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI3%E2%80%90CadastroUsuario%E2%80%90Relatorio)
 
 **UI4 — Cadastro de Médico (Guilherme)** · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI4%E2%80%90CadastroMedico%E2%80%90Modelagem) · [Robot](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI4%E2%80%90CadastroMedico%E2%80%90Robot) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI4%E2%80%90CadastroMedico%E2%80%90Relatorio)
+
+UI — Login com credenciais inválidas e sem token (Leticia)** · [Código Robot](https://github.com/isafmcl/VitalityWay/tree/main/tests/robot)
