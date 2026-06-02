@@ -102,28 +102,34 @@ Esta página apresenta a matriz de rastreabilidade do VitalityWay, relacionando 
 | TF9   | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | P  | -   |
 | TF10  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | -  | P   |
 
-> **Estados atualizados:** os testes marcados como **A (Aprovado)** correspondem aos casos efetivamente executados na atividade N2 AT1 (ver seção "Execução dos Testes" abaixo). Os demais permanecem **P (Pendente)** por serem testes modelados ainda não executados nesta etapa.
+> Os testes marcados como **A (Aprovado)** correspondem aos casos efetivamente executados na atividade N2 AT1. Os demais permanecem **P (Pendente)** por serem testes modelados ainda não executados.
+
+---
+
+## Modelagem dos Casos de Teste (CT01–CT18)
+
+| Bloco     | Técnica                   | Integrante | Casos                                                |
+| --------- | ------------------------- | ---------- | ---------------------------------------------------- |
+| CT01–CT06 | Partição de Equivalência  | Leticia    | Cadastro de idoso, Login, Agendamento                |
+| CT07–CT12 | Análise de Valor de Borda | Isabelle   | Datas-limite de agendamento, fonte, lembrete         |
+| CT13–CT18 | Tabela de Decisão         | Guilherme  | Combinações de login, agendamento, médico, histórico |
 
 ---
 
 ## Execução dos Testes (N2 AT1)
 
-Testes efetivamente executados com evidências registradas, por integrante do grupo.
-
 | Teste | Alvo | Tipo | Técnica | Ferramenta | Resultado | Integrante | Página |
 | ----- | ---- | ---- | ------- | ---------- | :-------: | ---------- | ------ |
 | API1 | `POST /login` | API | Part. Equivalência | Postman | ✅ 5/5 | Isabelle | [API1‑Relatorio](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API1%E2%80%90Relatorio) |
-| API2 | `POST /medicos` | API | Tabela de Decisão | Postman | ✅ 4/4 | Isabelle | [API2‑Relatorio](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Relatorio%E2%80%90Medico) |
+| API2 | `POST /consulta` | API | Tabela de Decisão | Postman | ✅ 4/4 | Isabelle | [API2‑Relatorio](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Relatorio%E2%80%90Medico) |
 | UI1 | Tela de Login | Interface | Part. Equivalência | Robot + Selenium | ✅ 4/4 | Isabelle | [UI1‑Relatorio](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI1%E2%80%90Relatorio) |
 | UI2 | Agendamento | Interface | Part. Equivalência | Robot + Selenium | ✅ 3/3 | Isabelle | [UI2‑Relatorio](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI2%E2%80%90Agendamento%E2%80%90Relatorio) |
 | UI3 | Cadastro de Usuário | Interface | Part. Equivalência | Robot + Selenium | ✅ 4/4 | Guilherme | [UI3‑Relatorio](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI3%E2%80%90CadastroUsuario%E2%80%90Relatorio) |
 | UI4 | Cadastro de Médico | Interface | Part. Equivalência | Robot + Selenium | ✅ 1/1 | Guilherme | [UI4‑Relatorio](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90UI4%E2%80%90CadastroMedico%E2%80%90Relatorio) |
-| CT11 | API Login válido | API | Part. Equivalência | Postman | ✅ | Leticia | [CT11 — API Login](https://github.com/isafmcl/VitalityWay/wiki/CT11-%E2%80%94-API-Login-credenciais-v%C3%A1lidas) |
-| CT12 | API Agendamento válido | API | Part. Equivalência | Postman | ✅ | Leticia | [CT12 — API Agendamento](https://github.com/isafmcl/VitalityWay/wiki/CT12-%E2%80%94-API-Agendamento-consulta-v%C3%A1lida) |
-| CT13 | Robot Login válido | Interface | Part. Equivalência | Robot Framework | ✅ | Leticia | [CT13 — Robot Login](https://github.com/isafmcl/VitalityWay/wiki/CT13-%E2%80%94-Robot-Login-credenciais-v%C3%A1lidas) |
-| CT14 | Robot Agendamento válido | Interface | Part. Equivalência | Robot Framework | ✅ | Leticia | [CT14 — Robot Agendamento](https://github.com/isafmcl/VitalityWay/wiki/CT14-%E2%80%94-Robot-Agendamento-consulta-v%C3%A1lida) |
+| API5 | Login com credenciais inválidas | API | Part. Equivalência | Postman | ✅ | Leticia | [API5‑Relatorio](https://github.com/isafmcl/VitalityWay/wiki/API5-%E2%80%94-Login-com-Credenciais-Inv%C3%A1lidas-%E2%80%94-Relat%C3%B3rio) |
+| API6 | Cadastro de médico sem token | API | Part. Equivalência | Postman | ✅ | Leticia | [API6‑Relatorio](https://github.com/isafmcl/VitalityWay/wiki/API6-%E2%80%94-Cadastro-de-M%C3%A9dico-sem-Token-%E2%80%94-Relat%C3%B3rio) |
 
-**Cobertura por integrante:** os três membros do grupo executaram testes com evidências — Isabelle (API1, API2, UI1, UI2), Guilherme (UI3, UI4) e Leticia (CT11–CT14 API e Robot).
+**Cobertura por integrante:** os três membros participaram da **modelagem** (Leticia → PE, Isabelle → BVA, Guilherme → TD) e da **execução** (Isabelle → API1/API2/UI1/UI2, Guilherme → UI3/UI4, Leticia → API5/API6).
 
 ---
 
