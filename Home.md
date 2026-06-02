@@ -71,7 +71,7 @@ N2 AT1 — Testes de API (Postman)
 
 **API6 — Cadastro de Médico sem Token (Leticia)** · [Endpoint](https://github.com/isafmcl/VitalityWay/wiki/API6-%E2%80%94-Cadastro-de-M%C3%A9dico-sem-Token-%E2%80%94-Endpoint) · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/API6-%E2%80%94-Cadastro-de-M%C3%A9dico-sem-Token-%E2%80%94-Modelagem) · [Postman](https://github.com/isafmcl/VitalityWay/wiki/API6-%E2%80%94-Cadastro-de-M%C3%A9dico-sem-Token-%E2%80%94-Postman) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/API6-%E2%80%94-Cadastro-de-M%C3%A9dico-sem-Token-%E2%80%94-Relat%C3%B3rio)
 
-** Cadastro de Médico / Agendamento (Isabelle)** · [Endpoint](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Endpoint%E2%80%90Medico) · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Modelagem%E2%80%90Medico) · [Postman](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Postman%E2%80%90Medico) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Relatorio%E2%80%90Medico)
+**API2 - Cadastro de Médico / Agendamento (Isabelle)** · [Endpoint](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Endpoint%E2%80%90Medico) · [Modelagem](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Modelagem%E2%80%90Medico) · [Postman](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Postman%E2%80%90Medico) · [Relatório](https://github.com/isafmcl/VitalityWay/wiki/N2%E2%80%90AT1%E2%80%90API2%E2%80%90Relatorio%E2%80%90Medico)
 
 ---
 
